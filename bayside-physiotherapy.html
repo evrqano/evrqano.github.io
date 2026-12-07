@@ -150,6 +150,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 .sticky{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:none;box-shadow:0 10px 30px rgba(0,0,0,.2)}
 @media (max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.hero .wrap,.visit{grid-template-columns:1fr}.links{display:none}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.steps{grid-template-columns:1fr}.steps svg{display:none}.fig{aspect-ratio:5/4}.c1{left:14px}}
 @media (max-width:640px){nav .btn{display:none}.sticky{display:inline-flex}.sec{padding:84px 0}.card{padding:28px}.journey{border-radius:26px;padding:80px 0}.s{min-height:150px}}
+.sticky{transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
+@media (max-width:640px){.sticky{left:12px!important;right:12px!important;bottom:12px!important;transform:translateY(140%)!important;justify-content:center;opacity:0;border-radius:14px!important;padding:16px!important}.sticky.on{transform:none!important;opacity:1}body{padding-bottom:84px}}
 </style>
 </head>
 <body>
@@ -262,4 +264,5 @@ gsap.from('.step',{y:40,opacity:0,stagger:.2,duration:.9,ease:'power3.out',scrol
 window.__rendered=true;
 })();
 </script>
+<script>(function(){var b=document.querySelector('.sticky'),h=document.querySelector('header,.hero');if(!b||!h||!('IntersectionObserver' in window)){b&&b.classList.add('on');return}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)},{threshold:0.05}).observe(h)})();</script>
 </body></html>

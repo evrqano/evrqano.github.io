@@ -132,7 +132,7 @@ h2 em{font-style:normal;color:var(--cyan)}
 .tog button{border:0;background:transparent;color:var(--mute);padding:11px 22px;border-radius:999px;font:600 14px var(--sans);cursor:pointer;transition:.25s}
 .tog button[aria-pressed=true]{background:var(--ink);color:#000}
 .svc{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.sv{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;cursor:pointer;transition:border-color .25s,transform .25s,opacity .3s;position:relative;text-align:left;color:var(--ink);font-family:inherit}
+.sv{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;cursor:pointer;transition:border-color .25s,box-shadow .25s;position:relative;text-align:left;color:var(--ink);font-family:inherit}
 .sv:hover{border-color:rgba(62,230,255,.5);transform:translateY(-4px)}
 .sv[aria-pressed=true]{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan),0 0 40px -10px rgba(62,230,255,.5)}
 .sv[aria-pressed=true]:after{content:"✓";position:absolute;top:16px;right:16px;width:24px;height:24px;border-radius:50%;background:var(--cyan);color:#001017;display:grid;place-items:center;font-size:13px;font-weight:700}
@@ -228,7 +228,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
   <div class="st" data-reveal><h3>We detail</h3><p>Careful, thorough work, done properly.</p></div>
   <div class="st" data-reveal><h3>Drive away</h3><p>Back to that showroom shine.</p></div>
  </div>
- <div class="ph">Before-and-after photos of real cars and customer reviews would go here, used with your permission.</div>
 </div></section>
 
 <section id="contact" style="padding-top:0"><div class="wrap">
@@ -277,7 +276,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
  document.querySelectorAll('.sv').forEach(s=>s.onclick=()=>{s.setAttribute('aria-pressed',s.getAttribute('aria-pressed')==='true'?'false':'true');upd()});
  document.querySelectorAll('#sz button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#sz button').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');upd()});
  function filt(){document.querySelectorAll('.sv').forEach(s=>{const on=s.dataset.m.split(' ').includes(mode);s.classList.toggle('off',!on);if(!on)s.setAttribute('aria-pressed','false')});
-  if(window.gsap&&!reduce)gsap.from('.sv:not(.off)',{y:20,opacity:0,stagger:.03,duration:.4});upd()}
+  if(window.gsap&&!reduce)gsap.fromTo('.sv:not(.off)',{y:20,autoAlpha:0},{y:0,autoAlpha:1,stagger:.03,duration:.4,overwrite:true,clearProps:'transform,opacity,visibility'});upd()}
  function upd(){const sel=[...document.querySelectorAll('.sv[aria-pressed=true]:not(.off)')].map(s=>s.querySelector('h3').textContent),sz=document.querySelector('#sz [aria-pressed=true]').textContent,where=mode==='studio'?'In the studio':'Mobile (at my place)';
   $('sum').innerHTML='<b>'+(sel.length?sel.join(' + '):'Pick a service above')+'</b><br>'+where+' · '+sz;
   const body='Hi Complete Car Detailing,\n\nI\'d like a quote for:\n'+(sel.map(s=>'- '+s).join('\n')||'-')+'\n\nWhere: '+where+'\nVehicle: '+sz+'\nMake and model:\nMy suburb:\nName and phone:';
