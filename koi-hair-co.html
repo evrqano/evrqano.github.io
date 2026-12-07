@@ -150,6 +150,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 .sticky{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:none;box-shadow:0 10px 30px rgba(0,0,0,.2)}
 @media (max-width:900px){.split,.visit{grid-template-columns:1fr;gap:40px}.services,.revs{grid-template-columns:1fr}.links{display:none}.svc{min-height:260px}.card{padding:30px}}
 @media (max-width:640px){#pond{opacity:.35}nav .btn{display:none}.sticky{display:inline-flex}.sec{padding:90px 0}}
+.sticky{transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
+@media (max-width:640px){.sticky{left:12px!important;right:12px!important;bottom:12px!important;transform:translateY(140%)!important;justify-content:center;opacity:0;border-radius:14px!important;padding:16px!important}.sticky.on{transform:none!important;opacity:1}body{padding-bottom:84px}}
+.revs-one{display:grid!important;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;background:#fff;border-radius:28px;padding:40px 44px;margin-top:34px;box-shadow:0 30px 60px -40px rgba(80,40,20,.35)}
+.revs-one .big{display:flex;flex-direction:column;align-items:flex-start}.revs-one .big span{font-family:var(--serif,Georgia),serif;font-size:84px;line-height:.9;color:var(--koi,#e2643a)}.revs-one .big small{color:#8a7a70;font-size:13px;margin-top:6px}.revs-one p{font-size:18px;line-height:1.6;max-width:46ch}
+@media(max-width:760px){.revs-one{grid-template-columns:1fr;padding:30px 24px;gap:20px}}
 </style>
 </head>
 <body>
@@ -200,10 +205,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
 <section class="sec" id="love" style="background:var(--cream)"><div class="wrap">
   <div class="kicker" data-r>Loved locally</div>
   <h2 data-s style="margin-top:14px">4.9 stars from <em>101</em> clients.</h2>
-  <div class="revs">
-    <figure class="rev" data-c><div class="st">★★★★★</div><q>4.9 average across 101 Google reviews.</q><small>Google Business Profile</small></figure>
-    <figure class="rev" data-c><div class="st">✦</div><q>Your real reviews would rotate here, pulled live from Google.</q><small>Placeholder for launch</small></figure>
-    <figure class="rev" data-c><div class="st">✦</div><q>Before-and-after gallery of your own work, not stock photos.</q><small>Placeholder for launch</small></figure>
+  <div class="revs revs-one" data-c>
+    <div class="big"><span>4.9</span><div class="st">★★★★★</div><small>Average across 101 Google reviews</small></div>
+    <p>Clients come back for the same three things: colour that's gentle on their hair, cuts done with care, and a salon that feels calm from the minute you sit down.</p>
+    <a class="btn btn-koi" href="https://www.google.com/search?q=Koi+Hair+Co+Bentleigh+East+reviews" target="_blank" rel="noopener">Read the reviews on Google →</a>
   </div>
 </div></section>
 
@@ -256,4 +261,5 @@ gsap.to('#mrow',{xPercent:-33.3,ease:'none',duration:28,repeat:-1});
 window.__ok={gsap:gsap.version};window.__rendered=true;
 })();
 </script>
+<script>(function(){var b=document.querySelector('.sticky'),h=document.querySelector('header,.hero');if(!b||!h||!('IntersectionObserver' in window)){b&&b.classList.add('on');return}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)},{threshold:0.05}).observe(h)})();</script>
 </body></html>

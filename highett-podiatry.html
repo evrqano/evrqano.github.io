@@ -145,6 +145,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .sticky{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:none;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 @media (max-width:1000px){.cats{grid-template-columns:repeat(2,1fr)}.clinics{grid-template-columns:1fr}.links{display:none}.cat{min-height:280px}}
 @media (max-width:640px){.cats{grid-template-columns:1fr}nav .btn{display:none}.sticky{display:inline-flex}.sec{padding:84px 0}.panel{padding:26px}.final{border-radius:26px;padding:70px 0}#steps{opacity:.4}}
+.sticky{transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
+@media (max-width:640px){.sticky{left:12px!important;right:12px!important;bottom:12px!important;transform:translateY(140%)!important;justify-content:center;opacity:0;border-radius:14px!important;padding:16px!important}.sticky.on{transform:none!important;opacity:1}body{padding-bottom:84px}}
 </style>
 </head>
 <body>
@@ -239,4 +241,5 @@ gsap.to('#crow',{xPercent:-50,ease:'none',duration:30,repeat:-1});
 window.__rendered=true;
 })();
 </script>
+<script>(function(){var b=document.querySelector('.sticky'),h=document.querySelector('header,.hero');if(!b||!h||!('IntersectionObserver' in window)){b&&b.classList.add('on');return}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)},{threshold:0.05}).observe(h)})();</script>
 </body></html>
