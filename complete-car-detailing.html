@@ -164,6 +164,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 @media (max-width:560px){.svc,.proc{grid-template-columns:1fr}nav .btn{display:none}.tog button{padding:10px 16px}
  .mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;gap:8px;padding:10px;background:rgba(7,8,10,.92);border-top:1px solid var(--line)}
  .mbar a{flex:1;justify-content:center;padding:14px}body{padding-bottom:74px}}
+
+/* mbar reveal 10 Dec */
+.mbar{transform:translateY(115%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}.mbar.on{transform:none}
 </style>
 </head>
 <body>
@@ -288,5 +291,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
  gsap.utils.toArray('[data-reveal]').forEach(el=>gsap.from(el,{y:34,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
 })();
 </script>
+<script>(function(){var b=document.querySelector('.mbar'),h=document.querySelector('.hero,header.hero,header');if(!b)return;if(!h||!('IntersectionObserver' in window)){b.classList.add('on');return}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)},{threshold:0.02}).observe(h)})();</script>
 </body>
 </html>

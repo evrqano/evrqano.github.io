@@ -182,6 +182,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
  .mbar a{flex:1;justify-content:center;padding:14px}body{padding-bottom:74px}
  .t1{left:0}.t2{right:0}
 }
+
+/* mbar reveal 10 Dec */
+.mbar{transform:translateY(115%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}.mbar.on{transform:none}
 </style>
 </head>
 <body>
@@ -310,5 +313,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
  document.querySelectorAll('[data-count]').forEach(el=>{const v=parseFloat(el.dataset.count),dd=el.dataset.count.includes('.')?1:0,oo={v:0};gsap.to(oo,{v,duration:1.6,delay:.5,ease:'power2.out',onUpdate:()=>el.textContent=oo.v.toFixed(dd)})});
 })();
 </script>
+<script>(function(){var b=document.querySelector('.mbar'),h=document.querySelector('.hero,header.hero,header');if(!b)return;if(!h||!('IntersectionObserver' in window)){b.classList.add('on');return}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)},{threshold:0.02}).observe(h)})();</script>
 </body>
 </html>
