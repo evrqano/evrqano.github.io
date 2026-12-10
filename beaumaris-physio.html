@@ -165,6 +165,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 @media (max-width:560px){.svc{grid-template-columns:1fr}nav .btn{display:none}
  .mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;gap:8px;padding:10px;background:rgba(245,239,228,.95);border-top:1px solid var(--line)}
  .mbar a{flex:1;justify-content:center;padding:14px}body{padding-bottom:74px}}
+.rom{background:#fff;border-radius:28px;padding:24px 24px 20px;box-shadow:0 30px 60px -36px rgba(11,58,60,.55);margin-bottom:60px}
+.romh{display:flex;justify-content:space-between;align-items:baseline}.romh span{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sea)}.romh b{font-family:var(--serif);font-size:44px;font-weight:400;color:var(--deep);line-height:1}
+.rom svg{width:100%;height:auto;display:block;margin:4px 0 8px}
+.rom input[type=range]{width:100%;accent-color:var(--coral);height:28px;cursor:grab}
+.romf{display:flex;gap:12px;align-items:baseline;margin-top:6px;min-height:46px}.romf b{font-family:var(--serif);font-weight:600;font-size:20px;color:var(--coral);white-space:nowrap}.romf span{font-size:14px;color:#5b6b6a}
+.hrs{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;border-top:1px solid rgba(11,58,60,.15);padding-top:26px}
+.hrs dl{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px}.hrs dt{color:#5b6b6a}.hrs dd{font-weight:600;margin-right:6px}.hrs dl div{display:flex;gap:8px}
+@media(max-width:960px){.rom{margin-bottom:30px;max-width:460px;width:100%;margin-inline:auto}.hrs{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -183,11 +191,23 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
   <div class="cta" data-reveal><a href="#where" class="btn btn-c">Show us where it hurts →</a><a href="tel:0395893264" class="btn btn-o">03 9589 3264</a></div>
   <p class="rate" data-reveal><span>★★★★★</span> 4.9 on Google</p>
  </div>
- <div class="hours-card" data-reveal>
-  <h4>Clinic hours</h4>
-  <span class="status" id="st"><i></i><span>…</span></span>
-  <dl><dt>Monday – Friday</dt><dd>8am – 6pm</dd><dt>Saturday</dt><dd>8am – 1pm</dd><dt>Sunday</dt><dd>Closed</dd></dl>
-  <small>Earlier or later by appointment.</small>
+ <div class="rom" id="rom" data-reveal aria-label="Interactive range of motion meter">
+  <div class="romh"><span>Range of motion</span><b id="deg">0°</b></div>
+  <svg viewBox="0 0 400 360" id="romsvg">
+   <circle cx="200" cy="150" r="118" fill="none" stroke="#e6dccb" stroke-width="2" stroke-dasharray="3 7"/>
+   <g fill="#0b3a3c" font-family="Figtree,sans-serif" font-size="11" text-anchor="middle" opacity=".55"><text x="200" y="292">0°</text><text x="336" y="154">90°</text><text x="200" y="22">180°</text></g>
+   <path id="arc" fill="rgba(224,122,95,.16)" stroke="#e07a5f" stroke-width="3"/>
+   <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M200 262 L186 336 M200 262 L214 336" stroke="#0b3a3c" stroke-width="15"/>
+    <path d="M200 150 L200 262" stroke="#0f5c5f" stroke-width="30"/>
+    <path id="armb" d="M196 156 L186 250" stroke="#0b3a3c" stroke-width="12" opacity=".35"/>
+    <path id="arm" stroke="#0b3a3c" stroke-width="13"/>
+   </g>
+   <circle cx="200" cy="112" r="21" fill="#0b3a3c"/>
+   <circle cx="200" cy="150" r="7" fill="#fff" stroke="#e07a5f" stroke-width="3"/>
+  </svg>
+  <input type="range" id="romr" min="0" max="170" value="0" aria-label="Shoulder angle">
+  <div class="romf"><b id="romt">Stiff</b><span id="roms">Drag the slider to lift the arm.</span></div>
  </div>
 </div>
 <div class="waves" aria-hidden="true"><svg viewBox="0 0 2880 140" preserveAspectRatio="none" id="wv"><path d="M0 70 C240 30 480 110 720 70 S1200 30 1440 70 S1920 110 2160 70 S2640 30 2880 70 V140 H0Z" fill="#0f5c5f" opacity=".18"/><path d="M0 95 C240 60 480 130 720 95 S1200 60 1440 95 S1920 130 2160 95 S2640 60 2880 95 V140 H0Z" fill="#0f5c5f" opacity=".3"/></svg></div>
@@ -241,6 +261,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
    <a href="tel:0395893264"><span>Phone</span><b>03 9589 3264</b></a>
    <a href="mailto:info@beaumarisphysio.com.au"><span>Email</span><b>info@beaumarisphysio.com.au</b></a>
   </div>
+  <div class="hrs"><span class="status" id="st"><i></i><span>…</span></span><dl><div><dt>Mon – Fri</dt><dd>8am – 6pm</dd></div><div><dt>Sat</dt><dd>8am – 1pm</dd></div><div><dt>Sun</dt><dd>Closed</dd></div><div><dt>Earlier or later</dt><dd>by appointment</dd></div></dl></div>
  </div>
 </div></section>
 
@@ -268,6 +289,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
   if(window.gsap&&!reduce)gsap.from('#rc span',{y:12,opacity:0,stagger:.06,duration:.4})}
  document.querySelectorAll('.spot').forEach(g=>{g.onclick=()=>pick(g.dataset.k);g.onkeydown=e=>{if(e.key==='Enter')pick(g.dataset.k)}});
  const m=new Date(new Date().toLocaleString('en-US',{timeZone:'Australia/Melbourne'})),d=m.getDay(),hr=m.getHours()+m.getMinutes()/60;
+ /* range of motion */
+ (function(){const A=$('arm'),R=$('romr'),C={x:200,y:150},L=104,r=58;let auto=true,cur=0,t0=performance.now();
+  const bands=[[0,'Stiff','Every movement starts somewhere. We\u2019ll assess you properly first.'],[60,'Getting there','Hands-on treatment and the right exercises, step by step.'],[120,'Nearly there','Clinical Pilates builds strength and control through the range.'],[160,'Moving freely','That\u2019s the goal. Let\u2019s get you there.']];
+  function draw(a){cur=a;const rad=a*Math.PI/180,ex=C.x+L*Math.sin(rad),ey=C.y+L*Math.cos(rad);A.setAttribute('d','M'+C.x+' '+C.y+' L'+ex.toFixed(1)+' '+ey.toFixed(1));
+   const ax=C.x+r*Math.sin(rad),ay=C.y+r*Math.cos(rad);$('arc').setAttribute('d',a<1?'':'M'+C.x+' '+C.y+' L'+C.x+' '+(C.y+r)+' A'+r+' '+r+' 0 '+(a>180?1:0)+' 0 '+ax.toFixed(1)+' '+ay.toFixed(1)+' Z');
+   $('deg').textContent=Math.round(a)+'°';let b=bands[0];bands.forEach(x=>{if(a>=x[0])b=x});if($('romt').textContent!==b[1]){$('romt').textContent=b[1];$('roms').textContent=b[2]}R.value=Math.round(a)}
+  function tick(now){if(auto){const ph=((now-t0)/1000)%9;const q=ph<4.5?(1-Math.cos(Math.PI*ph/4.5))/2:ph<6?1:(1+Math.cos(Math.PI*(ph-6)/3))/2;draw(q*170)}requestAnimationFrame(tick)}
+  if(reduce){draw(150)}else{draw(0);requestAnimationFrame(tick)}
+  R.addEventListener('input',()=>{auto=false;draw(+R.value)});
+  let to;R.addEventListener('change',()=>{clearTimeout(to);to=setTimeout(()=>{auto=true;t0=performance.now()-((cur/170)>.5?3000:0)},4000)});
+ })();
  const open=(d>=1&&d<=5&&hr>=8&&hr<18)||(d===6&&hr>=8&&hr<13);$('st').querySelector('span').textContent=open?'Open now':'Closed now · call or email to book';if(!open)$('st').classList.add('c');
  if(typeof gsap==='undefined')return;gsap.registerPlugin(ScrollTrigger);if(reduce)return;
  const lenis=new Lenis({lerp:.1});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
