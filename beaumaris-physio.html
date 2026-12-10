@@ -173,6 +173,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 .hrs{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;border-top:1px solid rgba(11,58,60,.15);padding-top:26px}
 .hrs dl{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:15px}.hrs dt{color:#5b6b6a}.hrs dd{font-weight:600;margin-right:6px}.hrs dl div{display:flex;gap:8px}
 @media(max-width:960px){.rom{margin-bottom:30px;max-width:460px;width:100%;margin-inline:auto}.hrs{grid-template-columns:1fr}}
+
+/* mbar reveal 10 Dec */
+.mbar{transform:translateY(115%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}.mbar.on{transform:none}
 </style>
 </head>
 <body>
@@ -309,5 +312,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
  gsap.utils.toArray('[data-card]').forEach((el,i)=>gsap.from(el,{y:40,opacity:0,duration:.7,delay:(i%4)*.06,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
 })();
 </script>
+<script>(function(){var b=document.querySelector('.mbar'),h=document.querySelector('.hero,header.hero,header');if(!b)return;if(!h||!('IntersectionObserver' in window)){b.classList.add('on');return}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)},{threshold:0.02}).observe(h)})();</script>
 </body>
 </html>

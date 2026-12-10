@@ -195,6 +195,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
  .mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:50;gap:8px;padding:10px;background:rgba(255,250,242,.95);border-top:1px solid var(--line)}
  .mbar a{flex:1;justify-content:center;padding:14px}body{padding-bottom:76px}
 }
+
+/* mobile overflow fix 10 Dec */
+html,body{overflow-x:clip}.ci b{overflow-wrap:anywhere;text-align:right;min-width:0}.ci a,.ci div{min-width:0}
+
+/* mbar reveal 10 Dec */
+.mbar{transform:translateY(115%);transition:transform .4s cubic-bezier(.2,.8,.2,1)}.mbar.on{transform:none}
 </style>
 </head>
 <body>
@@ -343,5 +349,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
  document.querySelectorAll('[data-count]').forEach(el=>{const v=parseFloat(el.dataset.count),d=el.dataset.count.includes('.')?1:0,p={v:d?0:1990};gsap.to(p,{v,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%'},onUpdate:()=>el.textContent=p.v.toFixed(d)})});
 })();
 </script>
+<script>(function(){var b=document.querySelector('.mbar'),h=document.querySelector('.hero,header.hero,header');if(!b)return;if(!h||!('IntersectionObserver' in window)){b.classList.add('on');return}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)},{threshold:0.02}).observe(h)})();</script>
 </body>
 </html>
