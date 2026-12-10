@@ -220,6 +220,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 @media (max-width:980px){.hero .wrap,.quiz,.visit{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.steps svg.path{display:none}.band .cols{grid-template-columns:1fr}.links{display:none}section{padding:80px 0}.band{padding:56px 28px}.map{max-width:560px;width:100%;margin:0 auto}}
 @media (max-width:600px){nav .btn{display:none}.qa,.qb,.vc,.vd{padding:30px 24px}.ans button{padding:16px;font-size:22px}.tile{font-size:11px;padding:9px;border-radius:11px}.tile small{display:none}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{aspect-ratio:1.5/1}.map{padding:20px;border-radius:26px}.grid{gap:7px}
  .dock{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px;transform:translateY(140%);opacity:0;transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}.dock.on{transform:none;opacity:1}.dock a{flex:1;justify-content:center;padding:15px}body{padding-bottom:84px}}
+
+/* mobile overflow fix 10 Dec */
+html,body{overflow-x:clip}.vd .r b{overflow-wrap:anywhere;min-width:0}.vc,.vd{min-width:0}
 </style>
 </head>
 <body>

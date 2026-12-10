@@ -169,6 +169,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
 @media (max-width:640px){.svc{grid-template-columns:1fr}.sv,.sv.big{grid-column:auto;border-right:0!important;min-height:0;gap:18px}nav .btn{display:none}.sticky{display:inline-flex}.sec{padding:84px 0}.bl,.br,.card{padding:26px}}
 .sticky{transition:transform .35s cubic-bezier(.2,.8,.2,1),opacity .35s}
 @media (max-width:640px){.sticky{left:12px!important;right:12px!important;bottom:12px!important;transform:translateY(140%)!important;justify-content:center;opacity:0;border-radius:14px!important;padding:16px!important}.sticky.on{transform:none!important;opacity:1}body{padding-bottom:84px}}
+
+/* mobile overflow fix 10 Dec */
+html,body{overflow-x:clip}@media (max-width:640px){.sticky{box-sizing:border-box;width:auto!important;max-width:calc(100vw - 24px)}}
 </style>
 </head>
 <body>
