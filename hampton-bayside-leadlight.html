@@ -175,7 +175,7 @@ blockquote cite{display:block;font-family:var(--sans);font-style:normal;font-siz
 
 /* quote */
 .qwrap{display:grid;grid-template-columns:1fr 1fr;gap:50px}
-.qf{background:var(--ink2);border:1px solid var(--line);border-radius:24px;padding:34px;display:grid;gap:22px}
+.qf{background:var(--ink2);border:1px solid var(--line);border-radius:24px;padding:34px;display:grid;gap:22px;align-self:start}
 .qf label{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);font-weight:700}
 .opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .opt{padding:10px 16px;border-radius:999px;border:1px solid rgba(244,237,225,.2);font-size:14px;background:none;transition:all .2s}
@@ -206,13 +206,53 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  .stat b{font-size:36px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* match game */
+.mt{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pane-c{background:#efe6d6;border-radius:18px;padding:18px;display:grid;gap:12px;justify-items:center;border:2px solid transparent;transition:border-color .3s,transform .3s;cursor:pointer}
+.pane-c:hover{transform:translateY(-3px)}
+.pane-c svg{width:100%;height:auto}
+.pane-c b{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute2)}
+.pane-c.right{border-color:#2f7a4d}.pane-c.wrong{border-color:#a8322a}
+.verdict{margin-top:20px;font-family:var(--serif);font-size:26px;font-style:italic;min-height:40px;color:var(--ink)}
+/* price factors */
+.pf{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pf div{border-top:1px solid var(--line);padding-top:20px}
+.pf b{font-family:var(--serif);font-size:28px;font-weight:500;display:block;line-height:1.1;margin-bottom:8px}
+.pf p{color:#bdb3a6;font-size:15.5px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:1px solid var(--line)}
+.steps div{padding:26px 22px 0 0}
+.steps i{font-style:normal;font-family:var(--serif);font-size:40px;color:var(--amber);display:block;line-height:1}
+.steps h3{font-size:17px;margin:12px 0 6px;font-weight:600}
+.steps p{color:#bdb3a6;font-size:15px}
+/* faq */
+.faq2{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}
+.faq2 details{border-bottom:1px solid rgba(20,17,15,.12)}
+.faq2 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-family:var(--serif);font-size:23px;font-weight:500;color:var(--ink)}
+.faq2 summary::-webkit-details-marker{display:none}
+.faq2 summary i{flex:none;font-style:normal;color:#a5671a;transition:transform .3s}
+.faq2 details[open] summary i{transform:rotate(45deg)}
+.faq2 details p{padding:0 0 22px;color:var(--mute2);max-width:40em}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.quotes figure{background:var(--ink2);border:1px solid var(--line);border-radius:18px;padding:26px}
+.quotes blockquote{color:var(--cream);font-size:clamp(20px,1.6vw,24px);font-family:var(--serif);font-style:italic;line-height:1.3}
+.quotes figcaption{color:var(--mute);font-size:13.5px;margin-top:14px}
+.mapl{margin-top:22px;aspect-ratio:16/10;border-radius:16px;overflow:hidden;border:1px solid var(--line);filter:grayscale(1) invert(.9) contrast(.9) sepia(.15)}
+.mapl iframe{width:100%;height:100%;border:0;display:block}
+footer.big{border-top:1px solid var(--line);padding:60px 0 110px;color:var(--mute);font-size:14px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+.fg h4{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:14px;font-weight:700}
+.fg a{display:block;margin-bottom:8px}.fg a:hover{color:var(--cream)}
+.legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px}
+@media (max-width:960px){.faq2 summary{font-size:19px;overflow-wrap:anywhere}.faq2>div,.faq2 details{min-width:0}.mt,.faq2{grid-template-columns:minmax(0,1fr);gap:36px}.pf,.quotes{grid-template-columns:minmax(0,1fr)}.steps,.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 <div class="concept">Concept preview made by EVRQANO for Hampton &amp; Bayside Leadlight. Not the official website.</div>
 <nav><div class="wrap">
  <a href="#top" class="logo"><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M2 40V18a16 16 0 0132 0v22z" fill="#1e1a17" stroke="#e0a030" stroke-width="2"/><path d="M18 4v36M2 22h32M7 9l22 22M29 9L7 31" stroke="#e0a030" stroke-width="1.4" opacity=".7"/><circle cx="18" cy="22" r="5" fill="#a3172f" stroke="#e0a030" stroke-width="1.4"/></svg><span>Hampton &amp; Bayside<small>Leadlight · Est. 2007</small></span></a>
- <div class="links"><a href="#design">Design a panel</a><a href="#repairs">Repairs</a><a href="#work">Our work</a><a href="#about">About Leigh</a><a href="#visit">Visit</a></div>
+ <div class="links"><a href="#design">Design a panel</a><a href="#repairs">Repairs</a><a href="#work">Our work</a><a href="#about">About Leigh</a><a href="#faq">FAQ</a><a href="#visit">Visit</a></div>
  <a class="btn btn-a" href="#visit">Talk about your window</a>
 </div></nav>
 
@@ -287,6 +327,56 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  </div>
 </div></section>
 
+<section id="match"><div class="wrap mt">
+ <div>
+  <div class="eyebrow">Matching existing leadlight</div>
+  <h2 style="margin-top:14px">Can you tell <em>which one is new?</em></h2>
+  <p style="color:#bdb3a6;margin-top:18px;font-size:17px">A good replica comes down to detail: the right glass colour and texture, the right gauge of lead, and the flow of the original design. A stock of old and rare glass makes it possible to match windows that are well over a century old.</p>
+  <p style="color:#bdb3a6;margin-top:12px;font-size:17px">Tap the panel you think is the new one.</p>
+  <div class="verdict" id="verdict"></div>
+ </div>
+ <div class="pair" id="pair">
+  <div class="pane-c" data-new="0"><svg viewBox="0 0 200 280" class="mp"></svg><b>Panel A</b></div>
+  <div class="pane-c" data-new="1"><svg viewBox="0 0 200 280" class="mp"></svg><b>Panel B</b></div>
+ </div>
+</div></section>
+
+<section class="light"><div class="wrap">
+ <div class="head"><div class="eyebrow">Getting a quote</div><h2 style="margin-top:14px">What affects <em>the price?</em></h2><p>There's no simple square-metre rate for leadlight. Every job is costed on its own circumstances, and a design can be made to work within your budget.</p></div>
+ <div class="pf" style="--line:rgba(20,17,15,.15)">
+  <div><b>The design</b><p style="color:var(--mute2)">More complex designs take more hours at the bench.</p></div>
+  <div><b>The glass</b><p style="color:var(--mute2)">Coloured and textured glasses vary widely in value.</p></div>
+  <div><b>The install</b><p style="color:var(--mute2)">Working at height, from scaffold or an elevated platform, adds cost.</p></div>
+ </div>
+ <div class="steps" style="--line:rgba(20,17,15,.15)">
+  <div><i>i.</i><h3>Get in touch</h3><p style="color:var(--mute2)">Call or email Leigh with a few details, and photos if you have them.</p></div>
+  <div><i>ii.</i><h3>Design &amp; quote</h3><p style="color:var(--mute2)">Work to a design brief, or design within a budget.</p></div>
+  <div><i>iii.</i><h3>Made by hand</h3><p style="color:var(--mute2)">Built in the Hampton East studio.</p></div>
+  <div><i>iv.</i><h3>Installed or repaired on site</h3><p style="color:var(--mute2)">A mobile on-site service across Melbourne.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="head"><div class="eyebrow">In their words</div><h2 style="margin-top:14px">Windows that look like <em>they've always been there.</em></h2></div>
+ <div class="quotes">
+  <figure><blockquote>“The (new) leadlights look like they have always been there, they match the (130 year) old windows beautifully.”</blockquote><figcaption>Sally, Brighton</figcaption></figure>
+  <figure><blockquote>“I am very happy with the leadlights, they are simple and elegant.”</blockquote><figcaption>Vivian, St Kilda</figcaption></figure>
+  <figure><blockquote>“Leigh is a real craftsman, our leadlight door surround was exactly what we wanted.”</blockquote><figcaption>David, Richmond</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="light" id="faq"><div class="wrap faq2">
+ <div><div class="eyebrow">Questions</div><h2 style="margin-top:14px">Good <em>to know.</em></h2></div>
+ <div>
+  <details open><summary>How much does a leadlight window cost?<i>+</i></summary><p>It depends on the design, the glass and the installation. Each job is priced on its own circumstances, and Leigh can design within your budget or cost a job to your brief.</p></details>
+  <details><summary>Can my broken window be repaired without removing it?<i>+</i></summary><p>Often, yes. If the lead is in good condition and the damage is limited to a few panes, on-site repair is usually the best option. It saves the cost of removal and keeps the window strong.</p></details>
+  <details><summary>My old leadlight lets water in. Can that be fixed?<i>+</i></summary><p>Over time the linseed oil in the putty breaks down. If the lead isn't too fatigued, on-site slurry puttying can make the window weatherproof again.</p></details>
+  <details><summary>Can you match the leadlight we already have?<i>+</i></summary><p>Yes. Glass colour and texture, lead gauge and the flow of the design are matched to the original, using a stock of old and rare glass.</p></details>
+  <details><summary>Do you work on church and heritage windows?<i>+</i></summary><p>Yes: restoration, conservation maintenance and new windows, following the principles of the Burra Charter: do no harm, keep the original fabric where possible, and remove windows only when necessary.</p></details>
+  <details><summary>Can I visit the studio?<i>+</i></summary><p>Yes, by appointment, at 414 Bluff Rd, Hampton East.</p></details>
+ </div>
+</div></section>
+
 <section id="visit"><div class="wrap qwrap">
  <div>
   <div class="head" style="margin-bottom:30px"><div class="eyebrow">Visit the studio</div><h2 style="margin-top:14px">Tell us about <em>your window.</em></h2><p>The studio works by appointment. Send a few details (photos help) and Leigh will come back to you.</p></div>
@@ -295,6 +385,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
    <div class="row"><span>Phone</span><b><a href="tel:0407858453">0407 858 453</a></b></div>
    <div class="row"><span>Email</span><b><a href="mailto:leigh@baysideleadlight.com.au">leigh@baysideleadlight.com.au</a></b></div>
    <div class="row"><span>Hours</span><b>Mon–Thu 8am–5pm · Fri 9am–4pm<br><span class="status" id="status"><i></i><em style="font-style:normal" id="st">…</em></span> · by appointment</b></div>
+   <div class="mapl"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=414%20Bluff%20Rd%2C%20Hampton%20East%20VIC%203188&z=15&output=embed"></iframe></div>
   </div>
  </div>
  <form class="qf" id="qf" data-rv>
@@ -306,7 +397,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  </form>
 </div></section>
 
-<footer><div class="wrap"><span>© Hampton &amp; Bayside Leadlight Company · 414 Bluff Rd, Hampton East</span><span>Concept preview by EVRQANO</span></div></footer>
+<footer class="big"><div class="wrap"><div class="fg">
+ <div><a href="#top" class="logo" style="font-size:20px">Hampton &amp; Bayside Leadlight</a><p style="margin-top:14px;max-width:26em">Stained glass and leadlight studio in Hampton East, established 2007 by Leigh Schellekens.</p></div>
+ <div><h4>Domestic</h4><a href="#work">Traditional &amp; contemporary</a><a href="#match">Matching existing</a><a href="#repairs">Repairs</a></div>
+ <div><h4>Heritage</h4><a href="#work">Church restorations</a><a href="#faq">Conservation</a><a href="#work">Art commissions</a></div>
+ <div><h4>Contact</h4><a href="tel:0407858453">0407 858 453</a><a href="mailto:leigh@baysideleadlight.com.au">Email Leigh</a><a href="#visit">414 Bluff Rd, Hampton East</a></div>
+</div><div class="legal"><span>© Hampton &amp; Bayside Leadlight Company</span><span>Concept preview by EVRQANO</span></div></div></footer>
 <div class="mbar"><a class="btn btn-a" href="tel:0407858453">Call Leigh</a><a class="btn btn-o" style="background:rgba(20,17,15,.92)" href="#visit">Send details</a></div>
 
 <script>
@@ -424,6 +520,21 @@ $('qf').addEventListener('submit',e=>{e.preventDefault();const v=g=>document.que
 (function(){const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Australia/Melbourne'}));const d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
  const open=(d>=1&&d<=4&&h>=8&&h<17)||(d===5&&h>=9&&h<16);$('status').classList.toggle('open',open);$('st').textContent=open?'Open now':'Closed now'})();
 
+
+/* match game panels */
+(function(){const NS='http://www.w3.org/2000/svg';
+ document.querySelectorAll('.mp').forEach((sv,idx)=>{const old=idx===0;const cols=old?['#8e2a2a','#b98a3a','#2f4f7a','#d9cfb4']:['#93302d','#bd8f3f','#33557f','#ded4ba'];
+  let h=`<rect width="200" height="280" rx="6" fill="#3a2f28"/><g stroke="#2b2622" stroke-width="${old?3.4:3}" stroke-linejoin="round">`;
+  h+=`<path d="M10 10h180v260H10z" fill="${cols[3]}"/>`;
+  for(let y=10;y<270;y+=40)h+=`<path d="M10 ${y}h20v40H10zM170 ${y}h20v40h-20z" fill="${(y/40|0)%2?cols[2]:cols[3]}"/>`;
+  h+=`<path d="M100 60l50 80-50 80-50-80z" fill="${cols[1]}"/><path d="M100 95l28 45-28 45-28-45z" fill="${cols[0]}"/><circle cx="100" cy="140" r="9" fill="${cols[3]}"/></g>`;
+  if(old)h+='<g opacity=".18" fill="#fff"><circle cx="60" cy="40" r="2"/><circle cx="140" cy="210" r="1.6"/><circle cx="120" cy="90" r="1.2"/><circle cx="50" cy="230" r="1.4"/></g><path d="M30 30c40 4 90-2 140 4" stroke="rgba(255,255,255,.08)" stroke-width="10" fill="none"/>';
+  sv.innerHTML=h});
+ let done=false;
+ document.querySelectorAll('.pane-c').forEach(c=>c.addEventListener('click',()=>{if(done)return;done=true;const right=c.dataset.new==='1';
+  document.querySelectorAll('.pane-c').forEach(x=>x.classList.add(x.dataset.new==='1'?'right':'wrong'));
+  document.getElementById('verdict').textContent=right?'Well spotted. Most people can\'t tell.':'Not quite. Panel B is the new one, and that\'s the point.'}));
+})();
 /* ---------- motion ---------- */
 if(!window.gsap||reduce){repair();return}
 gsap.registerPlugin(ScrollTrigger);

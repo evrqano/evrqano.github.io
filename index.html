@@ -32,6 +32,7 @@ html.lenis body {
   transition-duration: 1ms;
   transition-behavior: allow-discrete;
 }
+@media (max-width:860px){.aboutg{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 <script>/*!
  * GSAP 3.15.1
@@ -218,7 +219,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="cur" id="cur"></div><div class="cur2" id="cur2"></div>
 <nav id="nav"><div class="wrap">
   <a class="logo" href="#top"><i></i>EVRQANO</a>
-  <div class="links"><a href="#how">How it works</a><a href="#work">Styles</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+  <div class="links"><a href="#how">How it works</a><a href="#work">Styles</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
   <a class="btn btn-a" href="mailto:evrqano@gmail.com?subject=Free%20concept%20for%20my%20business">Get a free concept</a>
 </div></nav>
 
@@ -306,10 +307,35 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   </div>
 </div></section>
 
+<section class="sec" id="about" style="padding-top:0"><div class="wrap">
+  <div class="eye">Who's behind EVRQANO</div>
+  <h2 data-s>A small studio, <em>not a call centre</em>.</h2>
+  <div style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;margin-top:36px;align-items:start" class="aboutg">
+    <div style="font-size:18px;line-height:1.7;color:var(--ink)">
+      <p>Hi, I'm Leo. EVRQANO is a small web studio here in Melbourne, and I'm the person who designs your concept and answers your emails.</p>
+      <p style="margin-top:16px;color:var(--mute)">We work with local businesses that are great at what they do but have a website that doesn't show it. Instead of sending a sales pitch, I build a real working homepage for your business first, using what's already on your site and your Google listing. If you like it, we finish it and put it live. If you don't, that's the end of it.</p>
+      <p style="margin-top:16px;color:var(--mute)">No lock-in contracts, no hourly billing, and you own your domain and your site.</p>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;display:grid;gap:16px">
+      <div style="font-weight:600">What you can expect</div>
+      <div style="display:grid;gap:12px;color:var(--mute);font-size:15.5px">
+        <div>✓ A real person replies to every email</div>
+        <div>✓ Fixed prices, written down before you start</div>
+        <div>✓ 50% to start, 50% only once you're happy and it's live</div>
+        <div>✓ Two rounds of changes included</div>
+        <div>✓ Your domain, your content, your site</div>
+      </div>
+      <a class="btn btn-a" href="mailto:evrqano@gmail.com?subject=Hi%20Leo" style="justify-self:start;margin-top:6px">Email Leo</a>
+    </div>
+  </div>
+</div></section>
+
 <section class="sec" id="faq" style="padding-top:0"><div class="wrap">
   <div class="eye">FAQ</div>
   <h2 data-s>Straight <em>answers</em>.</h2>
   <div class="faq">
+    <details><summary>Why is my preview on a github.io address?</summary><p>GitHub is a well-known service that hosts web pages for free, so we use it for previews. It's just a normal page that opens in your browser, with nothing to download or sign up for. When your site goes live, it moves to your own address.</p></details>
+    <details><summary>Who will I actually be dealing with?</summary><p>Leo, the designer who made your concept. You'll email the same person from the first preview through to launch.</p></details>
     <details><summary>Do I pay anything for the concept?</summary><p>No. The concept is free with no obligation. You only pay the deposit once you decide to go ahead.</p></details>
     <details><summary>I already have a website. Can you redo it?</summary><p>Yes, that's most of what we do. We keep your domain and bring across your content, and your email keeps working.</p></details>
     <details><summary>Will I be on page one of Google?</summary><p>Nobody can honestly promise rankings. We build fast mobile pages with proper titles, service-area pages and a link to your Google Business Profile, which are the basics Google rewards.</p></details>
@@ -321,7 +347,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section class="final"><div class="glow" style="left:50%;top:50%;transform:translate(-50%,-50%)"></div><div class="wrap" style="position:relative">
   <div class="eye">Let's build yours</div>
   <h2 data-s>Want to see your <em>new site</em>?</h2>
-  <p style="color:var(--mute);margin:20px auto 0;max-width:44ch">Email us your business name. We'll send back a free concept, usually within a few business days.</p>
+  <p style="color:var(--mute);margin:20px auto 0;max-width:44ch">Email Leo your business name. I'll send back a free concept, usually within a few business days.</p>
   <div class="cta"><a class="btn btn-a" href="mailto:evrqano@gmail.com?subject=Free%20concept%20for%20my%20business">evrqano@gmail.com</a></div>
 </div></section>
 </main>
