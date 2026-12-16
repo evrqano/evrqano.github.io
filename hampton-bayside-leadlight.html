@@ -246,13 +246,41 @@ footer.big{border-top:1px solid var(--line);padding:60px 0 110px;color:var(--mut
 .fg a{display:block;margin-bottom:8px}.fg a:hover{color:var(--cream)}
 .legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px}
 @media (max-width:960px){.faq2 summary{font-size:19px;overflow-wrap:anywhere}.faq2>div,.faq2 details{min-width:0}.mt,.faq2{grid-template-columns:minmax(0,1fr);gap:36px}.pf,.quotes{grid-template-columns:minmax(0,1fr)}.steps,.fg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* real photo reel */
+.reel{padding:120px 0 120px;overflow:hidden;position:relative}
+.reel .head{margin-bottom:46px}
+.track{display:flex;gap:22px;padding-left:max(4vw,calc((100vw - 1200px)/2));will-change:transform}
+.ph{position:relative;flex:none;width:clamp(260px,30vw,420px);aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#1d1916;cursor:zoom-in;isolation:isolate;margin:0}
+.ph.w{width:clamp(320px,44vw,620px);aspect-ratio:5/4}
+.ph img{position:absolute;inset:-6%;width:112%;height:112%;object-fit:cover}
+.ph::after{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(255,224,160,.35),transparent 60%);mix-blend-mode:screen;opacity:0;transition:opacity .4s;pointer-events:none}
+.ph:hover::after{opacity:1}
+.ph .sweep{position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,transparent 35%,rgba(255,236,190,.3) 48%,transparent 60%);mix-blend-mode:screen;transform:translateX(-120%);pointer-events:none}
+.ph figcaption{position:absolute;left:16px;bottom:14px;right:16px;z-index:2;display:flex;justify-content:space-between;align-items:end;gap:10px;color:#fff;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.ph figcaption i{font-style:normal;font-family:var(--serif);font-size:19px;letter-spacing:0;text-transform:none;font-weight:500}
+.ph::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(transparent 55%,rgba(10,8,6,.72));pointer-events:none}
+.reelbar{display:flex;align-items:center;gap:16px;margin-top:34px;color:var(--mute);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+.reelbar .pb{flex:1;height:2px;background:var(--line);position:relative;overflow:hidden;max-width:420px}
+.reelbar .pb b{position:absolute;inset:0;background:var(--amber);transform-origin:left;transform:scaleX(0)}
+.wd .shot{margin:-26px -26px 22px;height:200px;border-radius:18px 18px 0 0;overflow:hidden;position:relative}
+.wd .shot img{width:100%;height:112%;object-fit:cover;display:block}
+.studio-shot{margin-top:28px;border-radius:20px;overflow:hidden;aspect-ratio:4/3;position:relative}
+.studio-shot img{width:100%;height:100%;object-fit:cover;display:block}
+.studio-shot span{position:absolute;left:14px;bottom:12px;background:rgba(20,17,15,.75);color:var(--cream);font-size:12.5px;padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,8,6,.92);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .35s;padding:4vh 4vw}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-width:100%;max-height:84vh;border-radius:12px;box-shadow:0 40px 120px rgba(0,0,0,.6);display:block;margin:auto}
+.lb p{color:var(--cream);margin-top:14px;text-align:center;font-family:var(--serif);font-size:22px}
+.lb button{position:absolute;top:18px;right:22px;background:none;border:0;color:var(--cream);font-size:38px;line-height:1}
+@media (max-width:960px){.track{overflow-x:auto;scroll-snap-type:x mandatory;padding-right:4vw;scrollbar-width:none}.track::-webkit-scrollbar{display:none}.ph{scroll-snap-align:center;width:78vw}.ph.w{width:86vw}.reel{padding:80px 0}}
 </style>
 </head>
 <body>
 <div class="concept">Concept preview made by EVRQANO for Hampton &amp; Bayside Leadlight. Not the official website.</div>
 <nav><div class="wrap">
  <a href="#top" class="logo"><svg viewBox="0 0 36 42" aria-hidden="true"><path d="M2 40V18a16 16 0 0132 0v22z" fill="#1e1a17" stroke="#e0a030" stroke-width="2"/><path d="M18 4v36M2 22h32M7 9l22 22M29 9L7 31" stroke="#e0a030" stroke-width="1.4" opacity=".7"/><circle cx="18" cy="22" r="5" fill="#a3172f" stroke="#e0a030" stroke-width="1.4"/></svg><span>Hampton &amp; Bayside<small>Leadlight · Est. 2007</small></span></a>
- <div class="links"><a href="#design">Design a panel</a><a href="#repairs">Repairs</a><a href="#work">Our work</a><a href="#about">About Leigh</a><a href="#faq">FAQ</a><a href="#visit">Visit</a></div>
+ <div class="links"><a href="#design">Design a panel</a><a href="#repairs">Repairs</a><a href="#gallery">Gallery</a><a href="#work">Our work</a><a href="#about">About Leigh</a><a href="#faq">FAQ</a><a href="#visit">Visit</a></div>
  <a class="btn btn-a" href="#visit">Talk about your window</a>
 </div></nav>
 
@@ -274,6 +302,13 @@ footer.big{border-top:1px solid var(--line);padding:60px 0 110px;color:var(--mut
   </div>
  </div>
 </div></header>
+
+<section class="reel" id="gallery">
+ <div class="wrap"><div class="head"><div class="eyebrow">From the studio</div><h2 style="margin-top:14px">Real windows. <em>Made right here.</em></h2><p>Every photo here is Hampton &amp; Bayside Leadlight's own work: domestic, heritage and commissioned. Tap any window to see it up close.</p></div></div>
+ <div class="track" id="track"></div>
+ <div class="wrap"><div class="reelbar"><span id="rc">01 / 16</span><div class="pb"><b id="rp"></b></div><span class="rh">Keep scrolling to move through the studio</span></div></div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-label="Photo"><button id="lbx" aria-label="Close">×</button><div><img id="lbi" alt=""><p id="lbp"></p></div></div>
 
 <section class="light" id="repairs"><div class="wrap rep">
  <div>
@@ -298,15 +333,15 @@ footer.big{border-top:1px solid var(--line);padding:60px 0 110px;color:var(--mut
 <section id="work"><div class="wrap">
  <div class="head"><div class="eyebrow">What we make</div><h2 style="margin-top:14px">Three kinds of <em>window.</em></h2><p>From a single front-door panel to church windows a century old, and artworks for public spaces.</p></div>
  <div class="worlds">
-  <div class="wd" data-rv><div class="glow" style="background:var(--amber)"></div>
+  <div class="wd" data-rv><div class="glow" style="background:var(--amber)"></div><div class="shot"><img loading="lazy" src="https://static.wixstatic.com/media/444dfb_8ead56887a23434080c78d55e02f3372.jpg/v1/fill/w_760,h_460,al_c,q_80,enc_auto/x.jpg" alt="Traditional leadlight by Hampton &amp; Bayside Leadlight"></div>
    <svg class="icon" viewBox="0 0 64 84"><path d="M4 82V30a28 28 0 0156 0v52z" fill="#2b2420" stroke="#e0a030" stroke-width="2"/><path d="M32 6v76M4 46h56M14 82l18-36 18 36" stroke="#e0a030" stroke-width="1.5" fill="none" opacity=".75"/><circle cx="32" cy="30" r="8" fill="#a3172f"/></svg>
    <h3>Domestic leadlight</h3><p>Front doors, bay windows and door surrounds, in traditional or contemporary designs.</p>
    <ul><li>Traditional Victorian &amp; Federation styles</li><li>Contemporary designs</li><li>Matching existing leadlight</li><li>On-site repairs &amp; slurry puttying</li></ul></div>
-  <div class="wd" data-rv><div class="glow" style="background:var(--cobalt)"></div>
+  <div class="wd" data-rv><div class="glow" style="background:var(--cobalt)"></div><div class="shot"><img loading="lazy" src="https://static.wixstatic.com/media/444dfb_df8675d6ae44467082f9e2c257b8b929~mv2.jpg/v1/fill/w_760,h_460,al_c,q_80,enc_auto/x.jpg" alt="Heritage stained glass"></div>
    <svg class="icon" viewBox="0 0 64 84"><path d="M4 82V34L32 4l28 30v48z" fill="#1b2235" stroke="#7aa2e8" stroke-width="2"/><path d="M32 4v78M4 50h56" stroke="#7aa2e8" stroke-width="1.5" opacity=".75"/><path d="M24 30h16M32 22v18" stroke="#e0a030" stroke-width="3"/><circle cx="18" cy="66" r="6" fill="#1f4fa3"/><circle cx="46" cy="66" r="6" fill="#a3172f"/></svg>
    <h3>Ecclesiastical &amp; heritage</h3><p>Restoration, conservation and new stained glass for churches and heritage buildings.</p>
    <ul><li>Church window restorations</li><li>Conservation maintenance</li><li>Assessing stages of deterioration</li><li>New stained glass windows</li></ul></div>
-  <div class="wd" data-rv><div class="glow" style="background:var(--em)"></div>
+  <div class="wd" data-rv><div class="glow" style="background:var(--em)"></div><div class="shot"><img loading="lazy" src="https://static.wixstatic.com/media/444dfb_75ff7fd7341d40d0b8f2def9acff2007~mv2_d_3172_3467_s_4_2.jpg/v1/fill/w_760,h_460,al_c,q_80,enc_auto/x.jpg" alt="Water Lilies commission"></div>
    <svg class="icon" viewBox="0 0 64 84"><rect x="4" y="4" width="56" height="78" rx="4" fill="#16261d" stroke="#7fd1a4" stroke-width="2"/><path d="M32 72V40M32 52c-10-2-16-10-16-18M32 46c10-2 14-8 14-16" stroke="#7fd1a4" stroke-width="2" fill="none"/><circle cx="16" cy="30" r="6" fill="#1f7a4d"/><circle cx="46" cy="28" r="6" fill="#e0a030"/><circle cx="32" cy="22" r="7" fill="#a3172f"/></svg>
    <h3>Art commissions</h3><p>Private artworks and large architectural pieces for community and public spaces.</p>
    <ul><li>Tree of Life, Tower House</li><li>45 Sock Monkeys, Federation Square</li><li>Creation Triptych</li><li>Water Lilies · Bellman windows</li></ul></div>
@@ -319,6 +354,7 @@ footer.big{border-top:1px solid var(--line);padding:60px 0 110px;color:var(--mut
   <h2 style="margin-top:14px">Trained in the trade. <em>Painted abroad.</em></h2>
   <p style="color:var(--mute2);font-size:17px;margin-top:18px">Leigh Schellekens completed the Stained Glass and Leadlighting trade apprenticeship in Melbourne, then trained internationally in stained glass painting. After years with some of Melbourne's most respected studios, he founded Hampton &amp; Bayside Leadlight in 2007 to keep the traditional craft alive, and push it somewhere new.</p>
   <div class="stat"><div><b data-c="2007">2007</b><span>studio founded</span></div><div><b data-c="25" data-s="+">25+</b><span>years of experience</span></div><div><b data-c="150">150</b><span>five-star Google reviews</span></div></div>
+  <div class="studio-shot" data-clip><img loading="lazy" src="https://static.wixstatic.com/media/444dfb_dc2f3f33c8ca48cc9f2300150a3d228a~mv2_d_4530_3324_s_4_2.jpg/v1/fill/w_1000,h_750,al_c,q_80,enc_auto/x.jpg" alt="At the bench in the Hampton East studio"><span>At the bench, Hampton East</span></div>
  </div>
  <div data-rv>
   <div class="stars">★★★★★</div>
@@ -521,6 +557,37 @@ $('qf').addEventListener('submit',e=>{e.preventDefault();const v=g=>document.que
  const open=(d>=1&&d<=4&&h>=8&&h<17)||(d===5&&h>=9&&h<16);$('status').classList.toggle('open',open);$('st').textContent=open?'Open now':'Closed now'})();
 
 
+
+/* real photo reel */
+(function(){const W='https://static.wixstatic.com/media/';
+const P=[['444dfb_ff113e622fb84350b1562ff4f0542732~mv2_d_3024_4032_s_4_2.jpg','Eastern Rosellas','Commission',0],
+['444dfb_05ba7e15ff8242e48a16fa8081c5b582~mv2_d_3162_2976_s_4_2.jpg','Lighthouse','Stained glass',0],
+['444dfb_8ead56887a23434080c78d55e02f3372.jpg','Traditional','Domestic',0],
+['444dfb_75ff7fd7341d40d0b8f2def9acff2007~mv2_d_3172_3467_s_4_2.jpg','Water Lilies','Commission',0],
+['444dfb_5047a32a33364db698d1b9a076657570~mv2_d_3066_2454_s_4_2.jpg','Bellman windows','Contemporary',1],
+['444dfb_98685a3714d044f9a681e657052c8584.jpg','Traditional arch','Domestic',0],
+['444dfb_df8675d6ae44467082f9e2c257b8b929~mv2.jpg','Heritage','Ecclesiastical',0],
+['444dfb_78e040f1d24a4f619296dbc405eeeb35~mv2_d_3328_2753_s_4_2.jpg','Painting the glass','Restoration',1],
+['444dfb_d042103ef38f4d109e39f4d92a536077.jpg','Floral','Domestic',0],
+['444dfb_c5c7225a309b4f4e8afdfd33c3eb154a~mv2_d_2358_2373_s_2.jpg','New window','Stained glass',0],
+['444dfb_1ef8897eb2bf4f0fbdf275648dbfccb5~mv2_d_2592_1936_s_2.jpg','Bellman windows','Contemporary',1],
+['444dfb_1a55924fec934ad9b4cdf931ad5c19af~mv2.jpg','Matched to the original','Matching',0],
+['444dfb_93f5e60cf00d4dc1ab67ebddcff7cba0~mv2_d_3312_2124_s_2.jpg','Water Lilies','Commission',1],
+['444dfb_e72714990b5743daa38d3001a9f06faf.jpg','Traditional','Domestic',0],
+['444dfb_750f10a74672464c95fa7eae977420a7~mv2_d_5184_3456_s_4_2.jpg','Projects','Commission',1],
+['444dfb_7da093115d9341c88c1f6e8be2443bb9.jpg','Traditional','Domestic',0]];
+const tr=document.getElementById('track');
+P.forEach(([id,t,c,w])=>{const f=document.createElement('figure');f.className='ph'+(w?' w':'');const sz=w?'w_1240,h_990':'w_840,h_1050';
+ f.innerHTML=`<img loading="lazy" src="${W}${id}/v1/fill/${sz},al_c,q_80,enc_auto/x.jpg" alt="${t}, by Hampton &amp; Bayside Leadlight"><div class="sweep"></div><figcaption><span>${c}</span><i>${t}</i></figcaption>`;
+ f.addEventListener('pointermove',e=>{const r=f.getBoundingClientRect();f.style.setProperty('--mx',(e.clientX-r.left)+'px');f.style.setProperty('--my',(e.clientY-r.top)+'px')});
+ f.addEventListener('click',()=>{const im=document.getElementById('lbi');im.src=`${W}${id}/v1/fit/w_1800,h_1400,q_85,enc_auto/x.jpg`;im.alt=t;document.getElementById('lbp').textContent=c+' · '+t;document.getElementById('lb').classList.add('on')});
+ tr.appendChild(f)});
+const lb=document.getElementById('lb');const close=()=>lb.classList.remove('on');document.getElementById('lbx').onclick=close;lb.addEventListener('click',e=>{if(e.target===lb)close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+const rc=document.getElementById('rc'),rp=document.getElementById('rp'),n=P.length,pad=x=>String(x).padStart(2,'0');
+window.__reelUpd=p=>{rp.style.transform='scaleX('+p+')';rc.textContent=pad(Math.min(n,1+Math.round(p*(n-1))))+' / '+n};
+tr.addEventListener('scroll',()=>window.__reelUpd(tr.scrollLeft/((tr.scrollWidth-tr.clientWidth)||1)),{passive:true});
+if(matchMedia('(max-width:960px)').matches)document.querySelector('.rh').textContent='Swipe to see more';
+})();
 /* match game panels */
 (function(){const NS='http://www.w3.org/2000/svg';
  document.querySelectorAll('.mp').forEach((sv,idx)=>{const old=idx===0;const cols=old?['#8e2a2a','#b98a3a','#2f4f7a','#d9cfb4']:['#93302d','#bd8f3f','#33557f','#ded4ba'];
@@ -546,6 +613,19 @@ gsap.from('.hero .eyebrow,.hero .lede,.hero .cta,.hero .ticks',{y:22,autoAlpha:0
 gsap.from(P,{opacity:0,duration:.5,stagger:{each:.006,from:'center'},delay:.2,ease:'power1.out'});
 const s={v:5};gsap.to(s,{v:38,duration:2.4,delay:.8,ease:'power2.inOut',onUpdate:()=>{$('sun').value=s.v;sun(s.v)}});
 gsap.utils.toArray('[data-rv]').forEach(el=>gsap.from(el,{y:36,autoAlpha:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 90%'}}));
+/* reel motion */
+(function(){const tr=document.getElementById('track');const figs=gsap.utils.toArray('.ph');
+ ScrollTrigger.matchMedia({
+ '(min-width:961px)':()=>{const dist=()=>tr.scrollWidth-innerWidth+innerWidth*.04;
+  const tw=gsap.to(tr,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'#gallery',start:'top top',end:()=>'+='+dist(),pin:true,scrub:.6,invalidateOnRefresh:true,onUpdate:st=>window.__reelUpd(st.progress)}});
+  figs.forEach(f=>{const img=f.querySelector('img');gsap.fromTo(img,{xPercent:-4},{xPercent:4,ease:'none',scrollTrigger:{trigger:f,containerAnimation:tw,start:'left right',end:'right left',scrub:true}});
+   gsap.to(f.querySelector('.sweep'),{xPercent:240,duration:1.6,ease:'power2.inOut',scrollTrigger:{trigger:f,containerAnimation:tw,start:'left 75%'}})})},
+ '(max-width:960px)':()=>{figs.slice(0,3).forEach((f,i)=>gsap.to(f.querySelector('.sweep'),{xPercent:240,duration:1.6,delay:i*.2,ease:'power2.inOut',scrollTrigger:{trigger:'#gallery',start:'top 60%'}}))}});
+ gsap.from('.track',{y:50,autoAlpha:0,duration:1.2,ease:'power3.out',scrollTrigger:{trigger:'#gallery',start:'top 80%'}});
+ gsap.utils.toArray('[data-clip]').forEach(el=>gsap.from(el,{clipPath:'inset(0 0 100% 0 round 20px)',duration:1.3,ease:'power4.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+ gsap.utils.toArray('.wd .shot img').forEach(im=>gsap.fromTo(im,{yPercent:-8},{yPercent:0,ease:'none',scrollTrigger:{trigger:im,start:'top bottom',end:'bottom top',scrub:true}}));
+})();
+
 ScrollTrigger.create({trigger:'#rep',start:'top 75%',once:true,onEnter:repair});
 document.querySelectorAll('[data-c]').forEach(b=>{if(b.tagName!=='B')return;const n=+b.dataset.c,s=b.dataset.s||'';const o={v:n>1000?1990:0};
  ScrollTrigger.create({trigger:b,start:'top 90%',once:true,onEnter:()=>gsap.to(o,{v:n,duration:1.4,ease:'power2.out',onUpdate:()=>b.textContent=Math.round(o.v)+s})})});
