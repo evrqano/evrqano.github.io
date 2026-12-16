@@ -2,11 +2,11 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cascone Auto Sport | Independent Porsche Service &amp; Motorsport, Moorabbin | Concept Preview</title>
-<meta name="description" content="Independent Porsche servicing, repairs, performance upgrades, engine and gearbox building, and motorsport support. Moorabbin, Melbourne, since 2012.">
+<title>Cascone Auto Sport | Independent Porsche Specialist, Moorabbin | Concept B</title>
+<meta name="description" content="Independent Porsche servicing, repairs, performance and motorsport, in Moorabbin since 2012. Genuine parts, specialist tools, engines and gearboxes built in house.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>html.lenis,
 html.lenis body {
   height: auto;
@@ -85,272 +85,403 @@ html.lenis body {
 <script>var z="1.3.30";function N(t,e,i){return Math.max(t,Math.min(e,i))}function Y(t,e,i){return(1-i)*t+i*e}function x(t,e,i,o){return Y(t,e,1-Math.exp(-i*o))}function C(t,e){return(t%e+e)%e}var F=0.05;class R{isRunning=!1;value=0;from=0;to=0;currentTime=0;lerp;duration;easing;onUpdate;advance(t){if(!this.isRunning)return;let e=!1;if(this.duration&&this.easing){this.currentTime+=t;let i=N(0,this.currentTime/this.duration,1);e=i>=1;let o=e?1:this.easing(i);this.value=this.from+(this.to-this.from)*o}else if(this.lerp){if(this.value=x(this.value,this.to,this.lerp*60,t),Math.abs(this.to-this.value)<F)this.value=this.to,e=!0}else this.value=this.to,e=!0;if(e)this.stop();this.onUpdate?.(this.value,e)}stop(){this.isRunning=!1}fromTo(t,e,{lerp:i,duration:o,easing:s,onStart:r,onUpdate:l}){this.from=this.value=t,this.to=e,this.lerp=i,this.duration=o,this.easing=s,this.currentTime=0,this.isRunning=!0,r?.(),this.onUpdate=l}}function W(t,e){let i;return function(...o){clearTimeout(i),i=setTimeout(()=>{i=void 0,t.apply(this,o)},e)}}class _{wrapper;content;width=0;height=0;scrollHeight=0;scrollWidth=0;debouncedResize;wrapperResizeObserver;contentResizeObserver;constructor(t,e,{autoResize:i=!0,debounce:o=250}={}){this.wrapper=t;this.content=e;if(i){if(this.debouncedResize=W(this.resize,o),this.wrapper instanceof Window)window.addEventListener("resize",this.debouncedResize);else this.wrapperResizeObserver=new ResizeObserver(this.debouncedResize),this.wrapperResizeObserver.observe(this.wrapper);this.contentResizeObserver=new ResizeObserver(this.debouncedResize),this.contentResizeObserver.observe(this.content)}this.resize()}destroy(){if(this.wrapperResizeObserver?.disconnect(),this.contentResizeObserver?.disconnect(),this.wrapper===window&&this.debouncedResize)window.removeEventListener("resize",this.debouncedResize)}resize=()=>{this.onWrapperResize(),this.onContentResize()};onWrapperResize=()=>{if(this.wrapper instanceof Window)this.width=window.innerWidth,this.height=window.innerHeight;else this.width=this.wrapper.clientWidth,this.height=this.wrapper.clientHeight};onContentResize=()=>{if(this.wrapper instanceof Window)this.scrollHeight=this.content.scrollHeight,this.scrollWidth=this.content.scrollWidth;else this.scrollHeight=this.wrapper.scrollHeight,this.scrollWidth=this.wrapper.scrollWidth};get limit(){return{x:this.scrollWidth-this.width,y:this.scrollHeight-this.height}}}class L{events={};emit(t,...e){let i=this.events[t]||[];for(let o=0,s=i.length;o<s;o++)i[o]?.(...e)}on(t,e){if(this.events[t])this.events[t].push(e);else this.events[t]=[e];return()=>{this.events[t]=this.events[t]?.filter((i)=>e!==i)}}off(t,e){this.events[t]=this.events[t]?.filter((i)=>e!==i)}destroy(){this.events={}}}var B=16.666666666666668,E={passive:!1};function D(t,e){if(t===1)return B;if(t===2)return e;return 1}class O{element;options;touchStart={x:0,y:0};lastDelta={x:0,y:0};window={width:0,height:0};emitter=new L;constructor(t,e={wheelMultiplier:1,touchMultiplier:1}){this.element=t;this.options=e;window.addEventListener("resize",this.onWindowResize),this.onWindowResize(),this.element.addEventListener("wheel",this.onWheel,E),this.element.addEventListener("touchstart",this.onTouchStart,E),this.element.addEventListener("touchmove",this.onTouchMove,E),this.element.addEventListener("touchend",this.onTouchEnd,E)}on(t,e){return this.emitter.on(t,e)}destroy(){this.emitter.destroy(),window.removeEventListener("resize",this.onWindowResize),this.element.removeEventListener("wheel",this.onWheel,E),this.element.removeEventListener("touchstart",this.onTouchStart,E),this.element.removeEventListener("touchmove",this.onTouchMove,E),this.element.removeEventListener("touchend",this.onTouchEnd,E)}onTouchStart=(t)=>{let{clientX:e,clientY:i}=t.targetTouches?t.targetTouches[0]:t;this.touchStart.x=e,this.touchStart.y=i,this.lastDelta={x:0,y:0},this.emitter.emit("scroll",{deltaX:0,deltaY:0,event:t})};onTouchMove=(t)=>{let{clientX:e,clientY:i}=t.targetTouches?t.targetTouches[0]:t,o=-(e-this.touchStart.x)*this.options.touchMultiplier,s=-(i-this.touchStart.y)*this.options.touchMultiplier;this.touchStart.x=e,this.touchStart.y=i,this.lastDelta={x:o,y:s},this.emitter.emit("scroll",{deltaX:o,deltaY:s,event:t})};onTouchEnd=(t)=>{this.emitter.emit("scroll",{deltaX:this.lastDelta.x,deltaY:this.lastDelta.y,event:t})};onWheel=(t)=>{let{deltaX:e,deltaY:i,deltaMode:o}=t,s=D(o,this.window.width),r=D(o,this.window.height);e*=s,i*=r,e*=this.options.wheelMultiplier,i*=this.options.wheelMultiplier,this.emitter.emit("scroll",{deltaX:e,deltaY:i,event:t})};onWindowResize=()=>{this.window={width:window.innerWidth,height:window.innerHeight}}}var I=(t)=>Math.min(1,1.001-2**(-10*t)),k=new WeakMap;class M{_isScrolling=!1;_isStopped=!1;_isLocked=!1;_isManuallyLocked=!1;_preventNextNativeScrollEvent=!1;_resetVelocityTimeout=null;_rafId=null;_isDraggingSelection=!1;nestedInstances=new Set;_nestedSweepFrame=0;_adopter=null;reducedMotionMediaQuery=window.matchMedia("(prefers-reduced-motion: reduce)");isTouching;isIos;time=0;userData={};lastVelocity=0;velocity=0;direction=0;options;targetScroll;animatedScroll;animate=new R;emitter=new L;dimensions;virtualScroll;static get(t){return k.get(t)}constructor({wrapper:t=window,content:e=document.documentElement,eventsTarget:i=t,smoothWheel:o=!0,syncTouch:s=!1,syncTouchLerp:r=0.075,touchInertiaExponent:l=1.7,duration:a,easing:u,lerp:v=0.1,infinite:S=!1,orientation:p="vertical",gestureOrientation:n=p==="horizontal"?"both":"vertical",touchMultiplier:m=1,wheelMultiplier:h=1,autoResize:f=!0,prevent:g,virtualScroll:d,overscroll:b=!0,autoRaf:y=!1,anchors:w=!1,autoToggle:c=!1,allowNestedScroll:H=!1,__experimental__naiveDimensions:T=!1,naiveDimensions:P=T,stopInertiaOnNavigate:V=!1,respectReducedMotion:A=!0}={}){if(window.lenisVersion=z,!window.lenis)window.lenis={};if(window.lenis.version=z,p==="horizontal")window.lenis.horizontal=!0;if(s===!0)window.lenis.touch=!0;if(this.isIos=/(iPad|iPhone|iPod)/g.test(navigator.userAgent),!t||t===document.documentElement)t=window;if(typeof a==="number"&&typeof u!=="function")u=I;else if(typeof u==="function"&&typeof a!=="number")a=1;if(this.options={wrapper:t,content:e,eventsTarget:i,smoothWheel:o,syncTouch:s,syncTouchLerp:r,touchInertiaExponent:l,duration:a,easing:u,lerp:v,infinite:S,gestureOrientation:n,orientation:p,touchMultiplier:m,wheelMultiplier:h,autoResize:f,prevent:g,virtualScroll:d,overscroll:b,autoRaf:y,anchors:w,autoToggle:c,allowNestedScroll:H,naiveDimensions:P,stopInertiaOnNavigate:V,respectReducedMotion:A},this.dimensions=new _(t,e,{autoResize:f}),this.updateClassName(),this.targetScroll=this.animatedScroll=this.actualScroll,this.options.wrapper.addEventListener("scroll",this.onNativeScroll),this.options.wrapper.addEventListener("scrollend",this.onScrollEnd,{capture:!0}),this.options.anchors||this.options.stopInertiaOnNavigate)this.options.wrapper.addEventListener("click",this.onClick);if(this.options.wrapper.addEventListener("pointerdown",this.onPointerDown),this.virtualScroll=new O(i,{touchMultiplier:m,wheelMultiplier:h}),this.virtualScroll.on("scroll",this.onVirtualScroll),this.options.autoToggle)this.checkOverflow(),this.rootElement.addEventListener("transitionend",this.onTransitionEnd);k.set(this.rootElement,this)}destroy(){for(let t of this.nestedInstances)t.destroy();if(this.nestedInstances.clear(),k.get(this.rootElement)===this)k.delete(this.rootElement);if(this.emitter.destroy(),this._resetVelocityTimeout!==null)clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=null;if(this.options.wrapper.removeEventListener("scroll",this.onNativeScroll),this.options.wrapper.removeEventListener("scrollend",this.onScrollEnd,{capture:!0}),this.options.wrapper.removeEventListener("pointerdown",this.onPointerDown),this.options.anchors||this.options.stopInertiaOnNavigate)this.options.wrapper.removeEventListener("click",this.onClick);if(this.options.autoToggle)this.rootElement.removeEventListener("transitionend",this.onTransitionEnd);if(this.virtualScroll.destroy(),this.dimensions.destroy(),this.cleanUpClassName(),this._rafId)cancelAnimationFrame(this._rafId)}on(t,e){return this.emitter.on(t,e)}off(t,e){return this.emitter.off(t,e)}onScrollEnd=(t)=>{if(!(t instanceof CustomEvent)){if(this.isScrolling==="smooth"||this.isScrolling===!1)t.stopPropagation()}};dispatchScrollendEvent=()=>{this.options.wrapper.dispatchEvent(new CustomEvent("scrollend",{bubbles:this.options.wrapper===window,detail:{lenisScrollEnd:!0}}))};get overflow(){let t=this.isHorizontal?"overflow-x":"overflow-y";return getComputedStyle(this.rootElement)[t]}checkOverflow(){if(["hidden","clip"].includes(this.overflow))this.internalStop();else this.internalStart()}onTransitionEnd=(t)=>{if(t.propertyName?.includes("overflow")&&t.target===this.rootElement)this.checkOverflow()};setScroll(t){if(this.isHorizontal)this.options.wrapper.scrollTo({left:t,behavior:"instant"});else this.options.wrapper.scrollTo({top:t,behavior:"instant"})}onClick=(t)=>{let o=t.composedPath().filter((r)=>r instanceof HTMLAnchorElement&&r.href).map((r)=>new URL(r.href)),s=new URL(window.location.href);if(this.options.anchors){let r=o.find((l)=>s.host===l.host&&s.pathname===l.pathname&&l.hash);if(r){let l=typeof this.options.anchors==="object"&&this.options.anchors?this.options.anchors:void 0,a=decodeURIComponent(r.hash);this.scrollTo(a,l);return}}if(this.options.stopInertiaOnNavigate){if(o.some((l)=>s.host===l.host&&s.pathname!==l.pathname)){this.internalReset();return}}};onPointerDown=(t)=>{if(t.button===1)this.internalReset()};isTouchOnSelectionHandle(t){let e=window.getSelection();if(!e||e.isCollapsed||e.rangeCount===0)return!1;let i=t.targetTouches[0]??t.changedTouches[0];if(!i)return!1;let o=e.getRangeAt(0).getClientRects();if(o.length===0)return!1;let s=o[0],r=o[o.length-1],l=40,a=Math.hypot(i.clientX-s.left,i.clientY-s.top)<=l,u=Math.hypot(i.clientX-r.right,i.clientY-r.bottom)<=l;return a||u}onVirtualScroll=(t)=>{if(typeof this.options.virtualScroll==="function"&&this.options.virtualScroll(t)===!1)return;let{deltaX:e,deltaY:i,event:o}=t;if(this.emitter.emit("virtual-scroll",{deltaX:e,deltaY:i,event:o}),o.ctrlKey)return;if(o.lenisStopPropagation)return;let s=o.type.includes("touch"),r=o.type.includes("wheel");if(s&&this.isIos){if(o.type==="touchstart")this._isDraggingSelection=this.isTouchOnSelectionHandle(o);if(this._isDraggingSelection){if(o.type==="touchend")this._isDraggingSelection=!1;return}}this.isTouching=o.type==="touchstart"||o.type==="touchmove";let l=e===0&&i===0;if(this.options.syncTouch&&s&&o.type==="touchstart"&&l&&!this.isStopped&&!this.isLocked){this.internalReset();return}let u=this.options.gestureOrientation==="vertical"&&i===0||this.options.gestureOrientation==="horizontal"&&e===0,v=this.options.allowNestedScroll==="smooth";if(l)return;if(u&&!v)return;let S=Math.abs(e)>=Math.abs(i)?"horizontal":"vertical";if(this._adopter&&S!==(this.isHorizontal?"horizontal":"vertical"))return;let p=o.composedPath();p=p.slice(0,p.indexOf(this.rootElement));let n=this.options.prevent,m=(c)=>typeof n==="function"&&n?.(c)||c.hasAttribute?.("data-lenis-prevent")||S==="vertical"&&c.hasAttribute?.("data-lenis-prevent-vertical")||S==="horizontal"&&c.hasAttribute?.("data-lenis-prevent-horizontal")||s&&c.hasAttribute?.("data-lenis-prevent-touch")||r&&c.hasAttribute?.("data-lenis-prevent-wheel"),h=p.find((c)=>c instanceof HTMLElement&&(m(c)||this.options.allowNestedScroll&&this.hasNestedScroll(c,{deltaX:e,deltaY:i})));if(h){if(v&&(r&&this.options.smoothWheel||s&&this.options.syncTouch)&&!p.slice(p.indexOf(h)).some((c)=>c instanceof HTMLElement&&m(c))&&this.isNestedAdoptable(h))this.adoptNestedScroller(h,t);return}if(u)return;let f=this.options.syncTouch&&s||this.options.smoothWheel&&r,g=!f&&o.type==="touchmove"&&!o.cancelable;if(this.isStopped||this.isLocked&&!g){if(o.cancelable)o.preventDefault();return}if(!f){this.isScrolling="native",this.isLocked=!1,this.animate.stop(),this.settleNativeScrollLater(),o.lenisStopPropagation=!0;return}let d=i;if(this.options.gestureOrientation==="both")d=Math.abs(i)>Math.abs(e)?i:e;else if(this.options.gestureOrientation==="horizontal")d=e;if(!this.options.overscroll||this.options.infinite||this.options.wrapper!==window&&this.limit>0&&(this.animatedScroll>0&&this.animatedScroll<this.limit||this.animatedScroll===0&&(this._adopter?d:i)>0||this.animatedScroll===this.limit&&(this._adopter?d:i)<0))o.lenisStopPropagation=!0;if(o.cancelable)o.preventDefault();let b=s&&this.options.syncTouch,w=s&&o.type==="touchend";if(w)d=Math.sign(d)*Math.abs(this.velocity)**this.options.touchInertiaExponent;this.scrollTo(this.targetScroll+d,{programmatic:!1,...b?{lerp:w?this.options.syncTouchLerp:1}:{lerp:this.options.lerp,duration:this.options.duration,easing:this.options.easing}})};resize(){this.sweepNestedInstances(),this.dimensions.resize(),this.animatedScroll=this.targetScroll=this.actualScroll,this.emit()}emit(){this.emitter.emit("scroll",this)}onNativeScroll=()=>{if(this._resetVelocityTimeout!==null)clearTimeout(this._resetVelocityTimeout),this._resetVelocityTimeout=null;if(this._preventNextNativeScrollEvent){this._preventNextNativeScrollEvent=!1;return}if(this.isScrolling===!1||this.isScrolling==="native"){let t=this.animatedScroll;if(this.animatedScroll=this.targetScroll=this.actualScroll,this.lastVelocity=this.velocity,this.velocity=this.animatedScroll-t,this.direction=Math.sign(this.animatedScroll-t),!this.isStopped)this.isScrolling="native";this.emit(),this.settleNativeScrollLater()}};settleNativeScrollLater(){if(this._resetVelocityTimeout!==null)clearTimeout(this._resetVelocityTimeout);this._resetVelocityTimeout=setTimeout(()=>{if(this._resetVelocityTimeout=null,this.isScrolling==="smooth")return;if(this.isScrolling===!1&&this.velocity===0)return;this.lastVelocity=this.velocity,this.velocity=0,this.isScrolling=!1,this.emit()},400)}internalReset(){this.isLocked=!1,this.isScrolling=!1,this.animatedScroll=this.targetScroll=this.actualScroll,this.lastVelocity=this.velocity=0,this.animate.stop()}reset(){this.internalReset(),this.emit()}start(){if(!this.isStopped)return;if(this.options.autoToggle){this.rootElement.style.removeProperty("overflow");return}this.internalStart()}internalStart(){if(!this.isStopped)return;this.internalReset(),this.isStopped=!1,this.emit()}stop(){if(this.isStopped)return;if(this.options.autoToggle){this.rootElement.style.setProperty("overflow","clip");return}this.internalStop()}internalStop(){if(this.isStopped)return;this.internalReset(),this.isStopped=!0,this.emit()}lock(){this._isManuallyLocked=!0,this.updateClassName()}unlock(){this._isManuallyLocked=!1,this._isLocked=!1,this.updateClassName()}raf=(t)=>{let e=this.time||t;if(this.time=t,this.animate.advance((t-e)*0.001),this.nestedInstances.size>0){for(let i of this.nestedInstances)i.time=e,i.raf(t);if(++this._nestedSweepFrame>=60)this._nestedSweepFrame=0,this.sweepNestedInstances()}if(this.options.autoRaf)this._rafId=this.isAnimating?requestAnimationFrame(this.raf):null};get isAnimating(){if(this.animate.isRunning)return!0;for(let t of this.nestedInstances)if(t.isAnimating)return!0;return!1}startRaf(){if(this._adopter)return this._adopter.startRaf();if(!this.options.autoRaf||this._rafId!==null)return;this._rafId=requestAnimationFrame((t)=>{this.time=t-16.666666666666668,this.raf(t)})}scrollTo(t,{offset:e=0,immediate:i=!1,lock:o=!1,programmatic:s=!0,lerp:r=s?this.options.lerp:void 0,duration:l=s?this.options.duration:void 0,easing:a=s?this.options.easing:void 0,onStart:u,onComplete:v,force:S=!1,userData:p}={}){if(this.prefersReducedMotion)if(s)i=!0;else r=1,l=void 0,a=void 0;if((this.isStopped||this._isLocked)&&!S)return;let n=t,m=e;if(typeof n==="string"&&["top","left","start","#"].includes(n))n=0;else if(typeof n==="string"&&["bottom","right","end"].includes(n))n=this.limit;else{let h=null;if(typeof n==="string"){if(h=n.startsWith("#")?document.getElementById(n.slice(1)):document.querySelector(n),!h)if(n==="#top")n=0;else console.warn("Lenis: Target not found",n)}else if(n instanceof Element)h=n;if(h){if(this.options.wrapper!==window){let w=this.rootElement.getBoundingClientRect();m-=this.isHorizontal?w.left:w.top}let f=h.getBoundingClientRect(),g=getComputedStyle(h),d=this.isHorizontal?Number.parseFloat(g.scrollMarginLeft):Number.parseFloat(g.scrollMarginTop),b=getComputedStyle(this.rootElement),y=this.isHorizontal?Number.parseFloat(b.scrollPaddingLeft):Number.parseFloat(b.scrollPaddingTop);n=(this.isHorizontal?f.left:f.top)+this.animatedScroll-(Number.isNaN(d)?0:d)-(Number.isNaN(y)?0:y)}}if(typeof n!=="number")return;if(n+=m,this.options.infinite){if(s){this.targetScroll=this.animatedScroll=this.scroll;let h=n-this.animatedScroll;if(h>this.limit/2)n-=this.limit;else if(h<-this.limit/2)n+=this.limit}}else n=N(0,n,this.limit);if(n===this.targetScroll){u?.(this),v?.(this);return}if(this.userData=p??{},i){this.animatedScroll=this.targetScroll=n,this.setScroll(this.scroll),this.internalReset(),this.preventNextNativeScrollEvent(),this.emit(),v?.(this),this.userData={},requestAnimationFrame(()=>{this.dispatchScrollendEvent()});return}if(!s)this.targetScroll=n;if(typeof l==="number"&&typeof a!=="function")a=I;else if(typeof a==="function"&&typeof l!=="number")l=1;this.animate.fromTo(this.animatedScroll,n,{duration:l,easing:a,lerp:r,onStart:()=>{if(o)this.isLocked=!0;this.isScrolling="smooth",u?.(this)},onUpdate:(h,f)=>{if(this.isScrolling="smooth",this.lastVelocity=this.velocity,this.velocity=h-this.animatedScroll,this.direction=Math.sign(this.velocity),this.animatedScroll=h,this.setScroll(this.scroll),s)this.targetScroll=h;if(!f)this.emit();if(f)this.internalReset(),this.emit(),v?.(this),this.userData={},requestAnimationFrame(()=>{this.dispatchScrollendEvent()}),this.preventNextNativeScrollEvent()}}),this.startRaf()}preventNextNativeScrollEvent(){this._preventNextNativeScrollEvent=!0,requestAnimationFrame(()=>{this._preventNextNativeScrollEvent=!1})}sweepNestedInstances(){for(let t of this.nestedInstances)if(!t.rootElement.isConnected)this.nestedInstances.delete(t),t.destroy()}isNestedAdoptable(t){if(k.has(t))return!1;if(t instanceof HTMLInputElement||t instanceof HTMLTextAreaElement||t instanceof HTMLSelectElement||t.isContentEditable)return!1;return!0}adoptNestedScroller(t,e){let i=getComputedStyle(t),o=["auto","overlay","scroll"].includes(i.overflowX)&&t.scrollWidth>t.clientWidth,s=["auto","overlay","scroll"].includes(i.overflowY)&&t.scrollHeight>t.clientHeight,r=o&&!s?"horizontal":"vertical",l=window.lenis?.horizontal,a=new M({wrapper:t,content:t.firstElementChild??t,eventsTarget:t,orientation:r,gestureOrientation:r,smoothWheel:this.options.smoothWheel,syncTouch:this.options.syncTouch,syncTouchLerp:this.options.syncTouchLerp,touchInertiaExponent:this.options.touchInertiaExponent,duration:this.options.duration,easing:this.options.easing,lerp:this.options.lerp,touchMultiplier:this.options.touchMultiplier,wheelMultiplier:this.options.wheelMultiplier,autoResize:this.options.autoResize,prevent:this.options.prevent,overscroll:this.options.overscroll,allowNestedScroll:this.options.allowNestedScroll,naiveDimensions:this.options.naiveDimensions,respectReducedMotion:this.options.respectReducedMotion,infinite:!1,anchors:!1,autoToggle:!1,stopInertiaOnNavigate:!1,autoRaf:!1});if(a._adopter=this,window.lenis)window.lenis.horizontal=l;if(this.nestedInstances.add(a),e.event.type.includes("touch"))a.virtualScroll.touchStart.x=this.virtualScroll.touchStart.x,a.virtualScroll.touchStart.y=this.virtualScroll.touchStart.y,a.virtualScroll.lastDelta.x=this.virtualScroll.lastDelta.x,a.virtualScroll.lastDelta.y=this.virtualScroll.lastDelta.y;a.onVirtualScroll(e)}hasNestedScroll(t,{deltaX:e,deltaY:i}){let o=Date.now();if(!t._lenis)t._lenis={};let s=t._lenis,r,l,a,u,v,S,p,n,m,h;if(o-(s.time??0)>2000){s.time=Date.now();let T=window.getComputedStyle(t);if(s.computedStyle=T,r=["auto","overlay","scroll"].includes(T.overflowX),l=["auto","overlay","scroll"].includes(T.overflowY),v=["auto"].includes(T.overscrollBehaviorX),S=["auto"].includes(T.overscrollBehaviorY),s.hasOverflowX=r,s.hasOverflowY=l,!(r||l))return!1;p=t.scrollWidth,n=t.scrollHeight,m=t.clientWidth,h=t.clientHeight,a=p>m,u=n>h,s.isScrollableX=a,s.isScrollableY=u,s.scrollWidth=p,s.scrollHeight=n,s.clientWidth=m,s.clientHeight=h,s.hasOverscrollBehaviorX=v,s.hasOverscrollBehaviorY=S}else a=s.isScrollableX,u=s.isScrollableY,r=s.hasOverflowX,l=s.hasOverflowY,p=s.scrollWidth,n=s.scrollHeight,m=s.clientWidth,h=s.clientHeight,v=s.hasOverscrollBehaviorX,S=s.hasOverscrollBehaviorY;if(!(r&&a||l&&u))return!1;let f=Math.abs(e)>=Math.abs(i)?"horizontal":"vertical",g,d,b,y,w,c;if(f==="horizontal")g=Math.round(t.scrollLeft),d=p-m,b=e,y=r,w=a,c=v;else if(f==="vertical")g=Math.round(t.scrollTop),d=n-h,b=i,y=l,w=u,c=S;else return!1;if(!c&&(g>=d||g<=0))return!0;return(b>0?g<d:g>0)&&y&&w}get rootElement(){return this.options.wrapper===window?document.documentElement:this.options.wrapper}get limit(){if(this.options.naiveDimensions){if(this.isHorizontal)return this.rootElement.scrollWidth-this.rootElement.clientWidth;return this.rootElement.scrollHeight-this.rootElement.clientHeight}return this.dimensions.limit[this.isHorizontal?"x":"y"]}get isHorizontal(){return this.options.orientation==="horizontal"}get actualScroll(){let t=this.options.wrapper;return this.isHorizontal?t.scrollX??t.scrollLeft:t.scrollY??t.scrollTop}get scroll(){return this.options.infinite?C(this.animatedScroll,this.limit):this.animatedScroll}get progress(){return this.limit===0?1:this.scroll/this.limit}get isScrolling(){return this._isScrolling}set isScrolling(t){if(this._isScrolling!==t)this._isScrolling=t,this.updateClassName()}get isStopped(){return this._isStopped}set isStopped(t){if(this._isStopped!==t)this._isStopped=t,this.updateClassName()}get isLocked(){return this._isLocked||this._isManuallyLocked}set isLocked(t){if(this._isLocked!==t)this._isLocked=t,this.updateClassName()}get isSmooth(){return this.isScrolling==="smooth"}get prefersReducedMotion(){return this.options.respectReducedMotion&&this.reducedMotionMediaQuery.matches}get className(){let t="lenis";if(this.options.autoToggle)t+=" lenis-autoToggle";if(this.isStopped)t+=" lenis-stopped";if(this.isLocked)t+=" lenis-locked";if(this.isScrolling)t+=" lenis-scrolling";if(this.isScrolling==="smooth")t+=" lenis-smooth";return t}updateClassName(){this.cleanUpClassName(),this.className.split(" ").forEach((t)=>{this.rootElement.classList.add(t)})}cleanUpClassName(){for(let t of Array.from(this.rootElement.classList))if(t==="lenis"||t.startsWith("lenis-"))this.rootElement.classList.remove(t)}}globalThis.Lenis=M;globalThis.Lenis.prototype=M.prototype;
 </script>
 <style>
-:root{--bg:#0b0c0e;--bg2:#131519;--bg3:#1b1e23;--fg:#eceef1;--mute:#8b919a;--y:#f2c230;--red:#e2372b;--line:rgba(236,238,241,.1);--sans:"Archivo",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+:root{--ivory:#f6f2ea;--paper:#fbf9f4;--ink:#141312;--ink2:#2a2826;--mute:#77726b;--line:rgba(20,19,18,.12);--gold:#a8823c;--red:#9e2a1f;--serif:"Fraunces",Georgia,serif;--sans:"Inter",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--fg);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:auto}
+body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer;color:inherit}
-.wrap{width:min(1220px,92vw);margin-inline:auto}
-.concept{background:#000;color:#6f757d;font-size:12.5px;text-align:center;padding:8px 12px}
-nav{position:sticky;top:0;z-index:40;background:rgba(11,12,14,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
-.logo{font-weight:900;font-size:20px;letter-spacing:.06em;text-transform:uppercase;display:flex;align-items:center;gap:10px;font-style:italic}
-.logo i{display:block;width:30px;height:16px;background:linear-gradient(90deg,var(--y) 0 33%,transparent 33% 44%,var(--y) 44% 66%,transparent 66% 77%,var(--y) 77%);transform:skewX(-20deg)}
-.logo small{font-style:normal;font-weight:600;font-size:11px;letter-spacing:.24em;color:var(--mute)}
-.links{display:flex;gap:30px;font-size:14px;font-weight:600;color:var(--mute);text-transform:uppercase;letter-spacing:.08em}.links a:hover{color:var(--fg)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;border:1.5px solid transparent;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);transition:background .2s,color .2s}
-.btn-y{background:var(--y);color:#111}.btn-y:hover{background:#ffd54d}
-.btn-o{background:var(--bg3)}.btn-o:hover{background:#262a31}
-.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--y)}
-h1,h2{font-weight:900;letter-spacing:-.02em;line-height:.95;text-transform:uppercase}
-h1{font-size:clamp(48px,7vw,104px);font-style:italic}h1 em,h2 em{font-style:italic;color:var(--y)}
-h2{font-size:clamp(36px,4.8vw,64px)}
+.wrap{width:min(1240px,90vw);margin-inline:auto}
+.concept{background:var(--ink);color:#9a948b;font-size:12px;text-align:center;padding:8px 12px;letter-spacing:.02em}
+.topbar{border-bottom:1px solid var(--line);font-size:12.5px;color:var(--mute)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:20px;padding:10px 0;flex-wrap:wrap}
+.topbar a:hover{color:var(--ink)}
+nav{position:sticky;top:0;z-index:40;background:rgba(246,242,234,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+.logo{font-family:var(--serif);font-size:25px;font-weight:500;letter-spacing:.01em}
+.logo span{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute);margin-top:-2px}
+.links{display:flex;gap:34px;font-size:14px;color:var(--ink2)}.links a{position:relative}.links a::after{content:"";position:absolute;left:0;right:100%;bottom:-4px;height:1px;background:var(--ink);transition:right .35s}.links a:hover::after{right:0}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:15px 26px;font-size:14px;font-weight:500;letter-spacing:.04em;border:1px solid var(--ink);transition:background .3s,color .3s}
+.btn-d{background:var(--ink);color:var(--ivory)}.btn-d:hover{background:transparent;color:var(--ink)}
+.btn-l{background:transparent}.btn-l:hover{background:var(--ink);color:var(--ivory)}
+.btn i{font-style:normal;transition:transform .3s}.btn:hover i{transform:translateX(4px)}
+.kicker{font-size:11.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:300;letter-spacing:-.02em;line-height:1.02}
+h1{font-size:clamp(52px,7.4vw,118px)}h2{font-size:clamp(40px,4.8vw,72px)}
+h1 em,h2 em{font-style:italic;font-weight:300;color:var(--red)}
 .ln{display:block;overflow:hidden}.ln>span{display:block}
-.lede{font-size:18px;color:#b6bbc3;max-width:32em;margin:24px 0 30px}
+p.lead{font-size:19px;color:var(--ink2);max-width:34em;line-height:1.6}
+section{padding:130px 0}
+.rule{height:1px;background:var(--line)}
 
 /* hero */
-.hero{position:relative;padding:56px 0 70px;overflow:hidden}
-.hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--y),transparent);opacity:.4}
-.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.mode{display:inline-grid;grid-template-columns:1fr 1fr;background:var(--bg3);padding:5px;gap:4px;margin-bottom:26px;clip-path:polygon(8px 0,100% 0,calc(100% - 8px) 100%,0 100%)}
-.mode button{border:0;background:none;padding:10px 26px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;color:var(--mute);clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%);transition:background .25s,color .25s}
-.mode button.on{background:var(--y);color:#111}
-.tach{position:relative;width:min(440px,84vw);margin-inline:auto;aspect-ratio:1}
-.tach svg{width:100%;height:100%}
-.readout{position:absolute;left:0;right:0;top:58%;text-align:center}
-.readout b{display:block;font-family:var(--mono);font-size:clamp(40px,5vw,56px);line-height:1}
-.readout span{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
-.mlist{list-style:none;display:grid;gap:8px;margin-top:6px}
-.mlist li{display:flex;gap:12px;align-items:baseline;font-weight:600;font-size:15.5px;color:#d5d9de}
-.mlist li::before{content:"";flex:none;width:14px;height:3px;background:var(--y);transform:translateY(-4px) skewX(-20deg)}
+.hero{padding:70px 0 0;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:end}
+.hero .meta{display:grid;gap:22px;padding-bottom:10px}
+.hero .meta p{color:var(--ink2);font-size:17.5px}
+.plate{margin-top:70px;position:relative;height:min(52vw,560px);background:linear-gradient(180deg,#e9e3d7,#ddd4c3);overflow:hidden}
+.plate svg{position:absolute;inset:0;width:100%;height:100%}
+.plate .cap{position:absolute;left:28px;bottom:24px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.plate .cap2{position:absolute;right:28px;bottom:24px;font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ink2)}
 
-.marquee{border-block:1px solid var(--line);overflow:hidden;background:var(--bg2)}
-.track{display:flex;gap:56px;width:max-content;padding:20px 0;animation:mq 34s linear infinite}
-.track span{font-weight:900;font-style:italic;font-size:22px;text-transform:uppercase;letter-spacing:.02em;color:#5c626b;white-space:nowrap}
-.track span b{color:var(--y);margin-right:56px}
-@keyframes mq{to{transform:translateX(-50%)}}
+/* trust */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.trust div{padding:34px 26px;border-right:1px solid var(--line)}.trust div:last-child{border-right:0}
+.trust b{display:block;font-family:var(--serif);font-weight:300;font-size:40px;line-height:1}
+.trust span{font-size:13px;color:var(--mute);letter-spacing:.04em}
 
-section{padding:110px 0}
-.head{max-width:680px;margin-bottom:54px}.head p{color:#a6acb4;margin-top:18px;font-size:17px}
+/* intro */
+.intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+.intro .big{font-family:var(--serif);font-weight:300;font-size:clamp(28px,2.8vw,40px);line-height:1.22;letter-spacing:-.01em}
+.intro .big em{font-style:italic;color:var(--red)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin-top:40px;color:var(--ink2)}
 
-/* hoist */
-.hoist{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
-.bay{position:relative;background:radial-gradient(70% 70% at 50% 40%,#1d2127,#0d0f12);border:1px solid var(--line);aspect-ratio:16/10;overflow:hidden}
-.bay svg{width:100%;height:100%;display:block}
-.hs{cursor:pointer}
-.hs circle.ring{fill:none;stroke:var(--y);stroke-width:2;transform-box:fill-box;transform-origin:center;animation:pulse 2s ease-out infinite}
-.hs circle.dot{fill:var(--y)}
-.hs.on circle.dot{fill:#fff}
-@keyframes pulse{from{transform:scale(.6);opacity:1}to{transform:scale(1.8);opacity:0}}
-.card{background:var(--bg2);border:1px solid var(--line);padding:32px;position:relative}
-.card::before{content:"";position:absolute;left:0;top:0;width:60px;height:4px;background:var(--y)}
-.card .k{font-family:var(--mono);font-size:12px;color:var(--y);letter-spacing:.14em;text-transform:uppercase}
-.card h3{font-size:30px;font-weight:900;text-transform:uppercase;font-style:italic;line-height:1;margin:12px 0 14px}
-.card p{color:#b6bbc3;font-size:15.5px}
-.card ul{list-style:none;margin-top:18px;display:grid;gap:8px}
-.card li{font-size:14.5px;color:#d5d9de;padding-left:18px;position:relative}.card li::before{content:"›";position:absolute;left:0;color:var(--y);font-weight:800}
-.pick{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-.pick button{background:var(--bg3);border:0;padding:8px 12px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
-.pick button.on{background:var(--y);color:#111}
+/* guide */
+.guide{background:var(--ink);color:var(--ivory)}
+.guide .kicker{color:#c9a865}
+.guide h2 em{color:#e0b26a}
+.gq{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;margin-top:60px;align-items:start}
+.opts{display:grid;gap:2px}
+.opt{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:22px 24px;background:#1d1b19;border:0;font-family:var(--serif);font-size:22px;font-weight:300;color:#d9d2c6;transition:background .3s,color .3s,padding .3s}
+.opt small{font-family:var(--sans);font-size:12px;letter-spacing:.2em;color:#7b746b}
+.opt.on{background:var(--ivory);color:var(--ink);padding-left:34px}
+.opt.on small{color:var(--gold)}
+.ans{border:1px solid rgba(246,242,234,.15);padding:44px;min-height:420px;position:relative}
+.ans .n{font-family:var(--serif);font-style:italic;font-size:110px;line-height:.8;color:rgba(246,242,234,.08);position:absolute;right:30px;top:30px}
+.ans h3{font-size:42px;margin-bottom:16px}
+.ans p{color:#bdb5a9;font-size:16.5px;max-width:30em}
+.ans ul{list-style:none;margin-top:26px;display:grid;gap:10px}
+.ans li{display:flex;gap:14px;align-items:baseline;font-size:15.5px;color:#e4ddd1}
+.ans li::before{content:"";flex:none;width:18px;height:1px;background:#c9a865;transform:translateY(-4px)}
+.ans .btn{margin-top:30px;border-color:var(--ivory);color:var(--ivory)}
+.ans .btn:hover{background:var(--ivory);color:var(--ink)}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.sv{padding:40px 34px 44px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);position:relative;transition:background .4s}
+.sv:nth-child(3n){border-right:0}
+.sv:hover{background:var(--paper)}
+.sv .no{font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:600}
+.sv h3{font-size:30px;margin:14px 0 12px}
+.sv p{color:var(--ink2);font-size:15px}
+.grp{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);position:absolute;right:30px;top:42px}
 
 /* story */
-.story{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.big{font-size:clamp(28px,3.2vw,42px);font-weight:800;line-height:1.15;letter-spacing:-.01em}
-.big em{color:var(--y);font-style:italic}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.facts div{background:var(--bg);padding:26px}
-.facts b{display:block;font-size:44px;font-weight:900;font-style:italic;line-height:1;color:var(--fg)}
-.facts span{font-size:13px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.portrait{aspect-ratio:4/5;background:#1b1a18;position:relative;overflow:hidden}
+.portrait svg{width:100%;height:100%}
+.portrait .tag{position:absolute;left:24px;bottom:22px;color:#d8cfc1;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.quote{font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(26px,2.6vw,36px);line-height:1.25;margin:26px 0 24px}
+.series{margin-top:34px;border-top:1px solid var(--line)}
+.series div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.series span{color:var(--mute);font-size:13px}
 
-/* contact */
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:50px}
-.cf{background:var(--bg2);border:1px solid var(--line);padding:34px;display:grid;gap:18px}
-.cf label{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.cf input,.cf select{width:100%;margin-top:8px;background:#0b0c0e;border:1px solid rgba(236,238,241,.14);padding:14px;color:var(--fg);font:inherit;font-size:15px}
-.cf .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.vc .row{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
-.vc .row span{font-family:var(--mono);color:var(--mute);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;padding-top:4px}
-.vc .row b{font-weight:700;overflow-wrap:anywhere}
-footer{padding:36px 0 110px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:60px;counter-reset:s}
+.st{border-top:1px solid var(--ink);padding-top:22px}
+.st b{font-family:var(--serif);font-style:italic;font-weight:300;font-size:46px;line-height:1;display:block;color:var(--gold)}
+.st h3{font-family:var(--sans);font-weight:600;font-size:17px;letter-spacing:0;margin:14px 0 6px;line-height:1.3}
+.st p{color:var(--ink2);font-size:15px}
+
+/* faq */
+.faq{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font-family:var(--serif);font-size:22px;font-weight:300}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{flex:none;font-style:normal;transition:transform .3s;color:var(--gold)}
+.qa details[open] summary i{transform:rotate(45deg)}
+.qa details p{padding:0 0 24px;color:var(--ink2);max-width:40em}
+
+/* book */
+.book{background:var(--paper);border-top:1px solid var(--line)}
+.bk{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.form{display:grid;gap:22px}
+.form label{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.form input,.form select,.form textarea{width:100%;margin-top:8px;border:0;border-bottom:1px solid rgba(20,19,18,.3);background:transparent;padding:12px 0;font:inherit;font-size:17px;color:var(--ink);outline:none;transition:border-color .3s}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--ink)}
+.form textarea{min-height:70px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.info .row{display:grid;grid-template-columns:120px 1fr;padding:18px 0;border-bottom:1px solid var(--line);font-size:16px}
+.info .row span{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);font-weight:600;padding-top:4px}
+.info .row b{font-weight:500;overflow-wrap:anywhere}
+.map{margin-top:30px;aspect-ratio:16/9;border:1px solid var(--line);filter:grayscale(1) contrast(1.05)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+footer{background:var(--ink);color:#a49d92;padding:70px 0 110px;font-size:14px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.fg h4{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#6f695f;margin-bottom:16px;font-weight:600}
+.fg a{display:block;margin-bottom:8px}.fg a:hover{color:var(--ivory)}
+.fg .logo{color:var(--ivory)}
+.legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:60px;padding-top:24px;border-top:1px solid rgba(246,242,234,.1);font-size:12.5px}
 .mbar{display:none}
 @media (max-width:980px){
- .links{display:none}nav .btn{display:none}
- .hero .wrap,.hoist,.story,.contact{grid-template-columns:minmax(0,1fr);gap:40px}
- .hero{padding:36px 0 56px}section{padding:80px 0}
- .cf .two{grid-template-columns:minmax(0,1fr)}
- .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}.mbar a{flex:1;min-width:0;justify-content:center;padding:15px 10px}
- .facts b{font-size:34px}.facts div{padding:20px}
+ .links,nav .btn{display:none}
+ .hero-grid,.intro,.gq,.story,.faq,.bk{grid-template-columns:minmax(0,1fr);gap:40px}
+ .trust{grid-template-columns:repeat(2,minmax(0,1fr))}.trust div:nth-child(2){border-right:0}.trust div{border-bottom:1px solid var(--line)}
+ .svc{grid-template-columns:minmax(0,1fr)}.sv{border-right:0}
+ .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cols,.two{grid-template-columns:minmax(0,1fr)}
+ .fg{grid-template-columns:repeat(2,minmax(0,1fr))}
+ section{padding:90px 0}
+ .qa summary{font-size:19px}.btn{white-space:normal}.ans{padding:30px;min-height:0}.ans h3{font-size:32px}
+ .plate{height:64vw;margin-top:44px}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}.mbar a{flex:1;justify-content:center;padding:15px 10px}
 }
-@media (prefers-reduced-motion:reduce){.track{animation:none}.hs circle.ring{animation:none}}
+@media (max-width:520px){.topbar .wrap span:nth-child(2){display:none}}
+
+/* real photos */
+.sv .ph{margin:-40px -34px 26px;height:210px;overflow:hidden;position:relative;background:#e9e4d9}
+.sv .ph img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.06);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.sv:hover .ph img{transform:scale(1.14)}
+.portrait img.real{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.reel{background:var(--ink);color:var(--ivory);padding:120px 0;overflow:hidden}
+.reel h2 em{color:var(--gold)}
+.reel .kicker{color:var(--gold)}
+.trk{display:flex;gap:22px;padding-left:max(4vw,calc((100vw - 1200px)/2));margin-top:56px;will-change:transform}
+.fr{position:relative;flex:none;width:clamp(300px,38vw,560px);aspect-ratio:4/3;border-radius:4px;overflow:hidden;margin:0;background:#222;cursor:zoom-in}
+.fr.t{width:clamp(240px,26vw,380px);aspect-ratio:4/5}
+.fr img{position:absolute;inset:-5%;width:110%;height:110%;object-fit:cover}
+.fr::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(20,19,18,.75));pointer-events:none}
+.fr figcaption{position:absolute;left:18px;bottom:14px;z-index:2;font-family:var(--serif);font-style:italic;font-size:20px}
+.fr figcaption small{display:block;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:2px}
+.fr .wipe{position:absolute;inset:0;background:var(--gold);z-index:3;transform-origin:right;pointer-events:none}
+.rbar{display:flex;align-items:center;gap:16px;margin-top:34px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#9a958c}
+.rbar .pb{flex:1;max-width:420px;height:1px;background:rgba(246,242,234,.2);position:relative}
+.rbar .pb b{position:absolute;inset:0;background:var(--gold);transform-origin:left;transform:scaleX(0)}
+.lbx{position:fixed;inset:0;z-index:200;background:rgba(14,13,12,.94);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .35s;padding:5vh 5vw}
+.lbx.on{opacity:1;pointer-events:auto}.lbx img{max-width:100%;max-height:82vh;display:block;margin:auto}
+.lbx p{text-align:center;color:var(--ivory);font-family:var(--serif);font-style:italic;font-size:20px;margin-top:12px}
+.lbx button{position:absolute;top:16px;right:22px;background:none;border:0;color:var(--ivory);font-size:38px;line-height:1}
+@media (max-width:980px){.trk{overflow-x:auto;scroll-snap-type:x mandatory;padding-right:4vw;scrollbar-width:none}.trk::-webkit-scrollbar{display:none}.fr{width:84vw;scroll-snap-align:center}.fr.t{width:70vw}.reel{padding:80px 0}.sv .ph{height:190px}}
 </style>
 </head>
 <body>
-<div class="concept">Concept preview made by EVRQANO for Cascone Auto Sport. Not the official website.</div>
+<div class="concept">Concept B made by EVRQANO for Cascone Auto Sport. Not the official website.</div>
+<div class="topbar"><div class="wrap"><a href="tel:0395550553">03 9555 0553</a><span>Factory 13/105-115 Cochranes Rd, Moorabbin</span><a href="mailto:casconeautosport@bigpond.com">casconeautosport@bigpond.com</a></div></div>
 <nav><div class="wrap">
- <a href="#top" class="logo"><i></i><span>Cascone<small> Auto Sport</small></span></a>
- <div class="links"><a href="#hoist">Services</a><a href="#story">Workshop</a><a href="#contact">Contact</a></div>
- <a class="btn btn-y" href="#contact">Book a service</a>
+ <a href="#top" class="logo">Cascone<span>Auto Sport · Moorabbin</span></a>
+ <div class="links"><a href="#guide">Your car</a><a href="#services">Services</a><a href="#reel">Gallery</a><a href="#story">The workshop</a><a href="#faq">Questions</a><a href="#book">Book</a></div>
+ <a class="btn btn-d" href="#book">Book a service <i>→</i></a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
- <div>
-  <div class="eyebrow">Independent Porsche specialists · Moorabbin</div>
-  <h1 style="margin-top:18px"><span class="ln"><span>Road car.</span></span><span class="ln"><span><em>Race car.</em></span></span><span class="ln"><span>Same hands.</span></span></h1>
-  <p class="lede">Log book servicing, repairs and upgrades for every model of Porsche, from a workshop that also builds and runs race cars. Genuine parts, specialist tools, all done in house.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-y" href="#contact">Book a service</a><a class="btn btn-o" href="#hoist">See what we do</a></div>
- </div>
- <div>
-  <div style="text-align:center"><div class="mode" role="tablist"><button class="on" data-m="road">Road</button><button data-m="track">Track</button></div></div>
-  <div class="tach">
-   <svg viewBox="0 0 400 400" id="tachSvg">
-    <circle cx="200" cy="200" r="186" fill="#121418" stroke="#2a2e35" stroke-width="2"/>
-    <circle cx="200" cy="200" r="170" fill="none" stroke="#1d2026" stroke-width="18"/>
-    <path id="arc" fill="none" stroke="#f2c230" stroke-width="18" stroke-linecap="butt"/>
-    <path id="redz" fill="none" stroke="#e2372b" stroke-width="18"/>
-    <g id="marks"></g>
-    <g id="needle"><path d="M196 200L200 52 204 200z" fill="#f2c230"/><circle cx="200" cy="200" r="14" fill="#0b0c0e" stroke="#f2c230" stroke-width="3"/></g>
-   </svg>
-   <div class="readout"><b id="rpm">0</b><span>rpm × 1</span></div>
+ <div class="hero-grid">
+  <div>
+   <div class="kicker">Independent Porsche specialists · Est. 2012</div>
+   <h1 style="margin-top:22px"><span class="ln"><span>Old-fashioned</span></span><span class="ln"><span>service, for</span></span><span class="ln"><span><em>your Porsche.</em></span></span></h1>
   </div>
-  <ul class="mlist" id="mlist" style="max-width:360px;margin-inline:auto"></ul>
+  <div class="meta">
+   <p>Every model of Porsche, serviced, repaired and improved with genuine parts and specialist tools, in a Moorabbin workshop that also builds and runs race cars.</p>
+   <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-d" href="#book">Book a service <i>→</i></a><a class="btn btn-l" href="#guide">What does my car need?</a></div>
+  </div>
+ </div>
+ <div class="plate" id="plate">
+  <svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" id="plateSvg">
+   <defs>
+    <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e3d7"/><stop offset="1" stop-color="#cfc5b2"/></linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b3833"/><stop offset=".6" stop-color="#1d1c1a"/><stop offset="1" stop-color="#0f0e0d"/></linearGradient>
+    <linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#55606b"/><stop offset="1" stop-color="#202429"/></linearGradient>
+    <radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="rgba(0,0,0,.35)"/><stop offset="1" stop-color="rgba(0,0,0,0)"/></radialGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="carclip"><path id="carPath" d="M206 404C194 382 200 362 236 354L520 300C562 260 612 240 662 236C724 232 774 238 824 256C904 284 992 314 1052 332C1078 340 1084 362 1082 404L966 404A66 66 0 0 0 834 404L446 404A66 66 0 0 0 314 404Z"/></clipPath>
+   </defs>
+   <rect width="1200" height="520" fill="url(#fl)"/>
+   <g stroke="rgba(20,19,18,.07)"><path d="M0 430H1200"/><path d="M0 470H1200"/></g>
+   <ellipse cx="644" cy="462" rx="460" ry="22" fill="url(#sh)"/>
+   <g id="car">
+    <path d="M314 404A66 66 0 0 1 446 404Z" fill="#1a1918"/><path d="M834 404A66 66 0 0 1 966 404Z" fill="#1a1918"/>
+    <path d="M206 404C194 382 200 362 236 354L520 300C562 260 612 240 662 236C724 232 774 238 824 256C904 284 992 314 1052 332C1078 340 1084 362 1082 404L966 404A66 66 0 0 0 834 404L446 404A66 66 0 0 0 314 404Z" fill="url(#bd)"/>
+    <path d="M538 302C580 266 622 250 664 248L672 302Z" fill="url(#gl)"/>
+    <path d="M686 302L682 248C732 246 772 252 814 268C850 281 878 292 898 302Z" fill="url(#gl)"/>
+    <path d="M244 352C420 318 700 296 1046 334" stroke="rgba(255,255,255,.10)" stroke-width="2" fill="none"/>
+    <path d="M300 376H1060" stroke="rgba(255,255,255,.05)" stroke-width="2"/>
+    <path d="M1040 344l38 4" stroke="#9e2a1f" stroke-width="7" stroke-linecap="round"/>
+    <path d="M214 368l30-6" stroke="#f3e7c8" stroke-width="7" stroke-linecap="round"/>
+    <g clip-path="url(#carclip)"><rect id="sw" x="-300" y="150" width="260" height="300" fill="url(#sweep)" transform="skewX(-20)"/></g>
+    <g id="wF"><circle cx="380" cy="404" r="54" fill="#0e0d0c"/><circle cx="380" cy="404" r="38" fill="#8a8780"/><circle cx="380" cy="404" r="11" fill="#0e0d0c"/><g stroke="#4a4844" stroke-width="5"><path d="M380 370v68M346 404h68M356 380l48 48M404 380l-48 48"/></g></g>
+    <g id="wR"><circle cx="900" cy="404" r="56" fill="#0e0d0c"/><circle cx="900" cy="404" r="39" fill="#8a8780"/><circle cx="900" cy="404" r="11" fill="#0e0d0c"/><g stroke="#4a4844" stroke-width="5"><path d="M900 369v70M865 404h70M875 379l50 50M925 379l-50 50"/></g></g>
+   </g>
+  </svg>
+  <div class="cap">Moorabbin · 30 minutes from the CBD</div>
+  <div class="cap2">Every model, since 2012</div>
+ </div>
+ <div class="trust">
+  <div><b>2012</b><span>Opened by Nick Cascone</span></div>
+  <div><b>All</b><span>Porsche models serviced</span></div>
+  <div><b>Genuine</b><span>Parts and tools, always</span></div>
+  <div><b>In house</b><span>Engines, gearboxes, diffs</span></div>
  </div>
 </div></header>
 
-<div class="marquee"><div class="track" id="mq"></div></div>
-
-<section id="hoist"><div class="wrap">
- <div class="head"><div class="eyebrow">On the hoist</div><h2 style="margin-top:14px">Tap the car. <em>See the work.</em></h2><p>No matter how big or small the job, we handle it in house, with a growing inventory of specialist tools and diagnostic equipment.</p></div>
- <div class="hoist">
-  <div class="bay">
-   <svg viewBox="80 150 640 340" id="car" preserveAspectRatio="xMidYMid meet">
-    <defs><linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9ccd1"/><stop offset=".55" stop-color="#8d939b"/><stop offset="1" stop-color="#4d535b"/></linearGradient>
-     <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4552"/><stop offset="1" stop-color="#151a20"/></linearGradient></defs>
-    <!-- hoist -->
-    <rect x="120" y="372" width="560" height="10" fill="#2a2e35"/><rect x="170" y="382" width="16" height="96" fill="#2a2e35"/><rect x="614" y="382" width="16" height="96" fill="#2a2e35"/>
-    <rect x="80" y="478" width="640" height="6" fill="#1d2026"/>
-    <path d="M150 372l40-26h420l40 26" fill="none" stroke="#f2c230" stroke-width="3" stroke-dasharray="10 8" opacity=".5"/>
-    <g id="carG">
-     <!-- generic sports coupe silhouette -->
-     <path d="M110 300c0-22 14-36 40-42l88-18c30-34 76-60 132-66 70-8 148 6 206 40l52 30c24 6 44 18 52 40v26c0 10-8 18-18 18H128c-10 0-18-8-18-18z" fill="url(#body)"/>
-     <path d="M262 236c30-30 70-48 112-52 56-6 112 4 158 30l-8 22H262z" fill="url(#glass)"/>
-     <path d="M394 186l-6 50" stroke="#8d939b" stroke-width="5"/>
-     <path d="M120 300h560" stroke="rgba(0,0,0,.25)" stroke-width="2"/>
-     <path d="M640 266l46 6" stroke="#e2372b" stroke-width="7" stroke-linecap="round"/>
-     <path d="M118 282l26-4" stroke="#fff3c4" stroke-width="7" stroke-linecap="round"/>
-     <g id="wF"><circle cx="232" cy="330" r="46" fill="#15181c"/><circle cx="232" cy="330" r="30" fill="#5d636b"/><circle cx="232" cy="330" r="8" fill="#15181c"/><path id="discF" d="M232 304v52M206 330h52M214 312l36 36M250 312l-36 36" stroke="#2a2e35" stroke-width="4"/></g>
-     <g id="wR"><circle cx="592" cy="330" r="48" fill="#15181c"/><circle cx="592" cy="330" r="31" fill="#5d636b"/><circle cx="592" cy="330" r="8" fill="#15181c"/><path d="M592 303v54M565 330h54M573 311l38 38M611 311l-38 38" stroke="#2a2e35" stroke-width="4"/></g>
-    </g>
-    <!-- hotspots -->
-    <g class="hs" data-k="engine" transform="translate(600 238)"><circle class="ring" r="16"/><circle class="dot" r="7"/></g>
-    <g class="hs" data-k="brakes" transform="translate(232 330)"><circle class="ring" r="16"/><circle class="dot" r="7"/></g>
-    <g class="hs" data-k="chassis" transform="translate(410 330)"><circle class="ring" r="16"/><circle class="dot" r="7"/></g>
-    <g class="hs" data-k="gearbox" transform="translate(520 300)"><circle class="ring" r="16"/><circle class="dot" r="7"/></g>
-    <g class="hs" data-k="diag" transform="translate(330 262)"><circle class="ring" r="16"/><circle class="dot" r="7"/></g>
-   </svg>
-  </div>
-  <div>
-   <div class="card" id="card"><div class="k" id="ck"></div><h3 id="ch"></h3><p id="cp"></p><ul id="cl"></ul></div>
-   <div class="pick" id="pick"></div>
-  </div>
- </div>
-</div></section>
-
-<section id="story" style="background:var(--bg2)"><div class="wrap story">
+<section><div class="wrap intro">
+ <div><div class="kicker">The approach</div></div>
  <div>
-  <div class="eyebrow">The workshop</div>
-  <p class="big" style="margin-top:18px">Nick Cascone opened the doors in 2012 to bring back <em>old-fashioned service</em> and attention to detail.</p>
-  <p style="color:#a6acb4;margin-top:20px;font-size:16.5px">By then he'd spent over a decade in the trade, most of it in motorsport. That background runs through everything: a dedicated sealed engine room for road and race engines, gearboxes and differentials, and the same care whether it's a weekend car or a race car.</p>
- </div>
- <div class="facts">
-  <div><b data-n="2012">2012</b><span>Workshop opened</span></div>
-  <div><b>30<small style="font-size:20px"> min</small></b><span>From the CBD</span></div>
-  <div><b>100%</b><span>Genuine parts &amp; tools</span></div>
-  <div><b>In house</b><span>Engines, gearboxes, diffs</span></div>
- </div>
-</div></section>
-
-<section id="contact"><div class="wrap contact">
- <div>
-  <div class="head" style="margin-bottom:28px"><div class="eyebrow">Book in</div><h2 style="margin-top:14px">Tell us about <em>your car.</em></h2><p>Leave your details and we'll call you back, or call the workshop directly.</p></div>
-  <div class="vc">
-   <div class="row"><span>Workshop</span><b>Factory 13/105-115 Cochranes Rd, Moorabbin VIC 3189</b></div>
-   <div class="row"><span>Phone</span><b><a href="tel:0395550553">03 9555 0553</a></b></div>
-   <div class="row"><span>Mobile</span><b><a href="tel:0409959072">0409 959 072</a></b></div>
-   <div class="row"><span>Email</span><b><a href="mailto:casconeautosport@bigpond.com">casconeautosport@bigpond.com</a></b></div>
+  <p class="big">Nick saw a gap for a workshop that brought back <em>old-fashioned service</em> and attention to detail. So in 2012, he opened one.</p>
+  <div class="cols">
+   <p>No matter how big or small the job, it's handled in house. The workshop keeps a growing inventory of specialist tools and diagnostic equipment, so nothing has to be sent away.</p>
+   <p>Genuine parts and tools are used on every car, because the goal is simple: keep your pride and joy in the best possible condition, at all times.</p>
   </div>
  </div>
- <form class="cf" id="cf">
-  <div class="two"><div><label for="n">Your name</label><input id="n" required></div><div><label for="p">Phone</label><input id="p" required></div></div>
-  <div class="two"><div><label for="m">Model &amp; year</label><input id="m" placeholder="e.g. 997 Carrera, 2006"></div>
-  <div><label for="s">What do you need?</label><select id="s"><option>Log book service</option><option>Repairs</option><option>Pre-purchase appraisal</option><option>Performance upgrade</option><option>Engine / gearbox build</option><option>Track support</option></select></div></div>
-  <button class="btn btn-y" style="justify-content:center">Call me back →</button>
- </form>
 </div></section>
 
-<footer><div class="wrap"><span>© Cascone Auto Sport · Moorabbin, Melbourne</span><span>Concept preview by EVRQANO</span></div></footer>
-<div class="mbar"><a class="btn btn-y" href="tel:0395550553">Call workshop</a><a class="btn btn-o" href="#contact">Book</a></div>
+<section class="reel" id="reel">
+ <div class="wrap"><div class="kicker">Inside Cascone</div><h2 style="margin-top:18px;max-width:16ch">From the hoist <em>to the grid.</em></h2><p style="max-width:34em;color:#b9b3a8;margin-top:18px">Real photos from the workshop and the track: road cars in for service, race cars being prepared, and race days at the circuit.</p></div>
+ <div class="trk" id="trk"></div>
+ <div class="wrap"><div class="rbar"><span id="rcn">01 / 09</span><div class="pb"><b id="rpb"></b></div><span id="rhint">Keep scrolling</span></div></div>
+</section>
+<div class="lbx" id="lbx" role="dialog" aria-label="Photo"><button id="lbc" aria-label="Close">×</button><div><img id="lbim" alt=""><p id="lbt"></p></div></div>
+
+<section class="guide" id="guide"><div class="wrap">
+ <div class="kicker">A quick guide</div>
+ <h2 style="margin-top:18px;max-width:14ch">What does <em>your Porsche</em> need?</h2>
+ <div class="gq">
+  <div class="opts" id="opts"></div>
+  <div class="ans" id="ans"><div class="n" id="an"></div><h3 id="ah"></h3><p id="ap"></p><ul id="al"></ul><a class="btn" href="#book" id="ab">Book this in <i>→</i></a></div>
+ </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+ <div style="display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:60px"><div><div class="kicker">Services</div><h2 style="margin-top:18px">Road. Performance. <em>Race.</em></h2></div><p style="max-width:26em;color:var(--ink2)">A full range of services for any model of Porsche, from a log book service to a race engine.</p></div>
+ <div class="svc" id="svc"></div>
+</div></section>
+
+<section id="story" style="padding-top:0"><div class="wrap story">
+ <div class="portrait">
+  <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">
+   <rect width="400" height="500" fill="#1b1a18"/>
+   <g opacity=".9">
+    <rect x="70" y="150" width="260" height="200" rx="6" fill="#2a2825" stroke="#4a463f" stroke-width="2"/>
+    <g fill="#8a8780"><rect x="96" y="176" width="44" height="64" rx="4"/><rect x="152" y="176" width="44" height="64" rx="4"/><rect x="208" y="176" width="44" height="64" rx="4"/><rect x="264" y="176" width="44" height="64" rx="4"/></g>
+    <g fill="#3b3833"><circle cx="118" cy="280" r="20"/><circle cx="174" cy="280" r="20"/><circle cx="230" cy="280" r="20"/><circle cx="286" cy="280" r="20"/></g>
+    <path d="M70 330h260" stroke="#a8823c" stroke-width="2"/>
+    <path d="M200 90v60M170 90h60" stroke="#4a463f" stroke-width="6" stroke-linecap="round"/>
+   </g>
+   <g id="dust" fill="#c9a865"></g>
+  </svg>
+  <img class="real" loading="lazy" src="https://www.casconeautosport.com.au/wp-content/uploads/2014/09/chassis1b.jpg" alt="Cars on the hoists inside the Cascone Auto Sport workshop"><div class="tag">Inside the workshop</div>
+ </div>
+ <div>
+  <div class="kicker">The workshop</div>
+  <p class="quote">"No matter how big or how small a job you have for us, we can handle it."</p>
+  <p style="color:var(--ink2)">Before opening Cascone Auto Sport, Nick had spent over ten years in the trade, most of it focused on motorsport. Today the workshop builds, maintains and runs race cars across a long list of categories, and the same people look after your road car.</p>
+  <p style="color:var(--ink2);margin-top:14px">A dedicated, sealed engine room is where road and race engines, gearboxes and differentials are built.</p>
+  <div class="series" id="series"></div>
+ </div>
+</div></section>
+
+<section style="background:var(--paper);border-block:1px solid var(--line)"><div class="wrap">
+ <div class="kicker">How it works</div>
+ <h2 style="margin-top:18px">Booking your car <em>in.</em></h2>
+ <div class="steps">
+  <div class="st"><b>i.</b><h3>Get in touch</h3><p>Call, email or use the form below. Tell us the model and what you'd like done.</p></div>
+  <div class="st"><b>ii.</b><h3>Drop it at the workshop</h3><p>Cochranes Road, Moorabbin, about 30 minutes from the CBD.</p></div>
+  <div class="st"><b>iii.</b><h3>We get to work</h3><p>Genuine parts, specialist tools and factory diagnostics, all in house.</p></div>
+  <div class="st"><b>iv.</b><h3>Back on the road</h3><p>Collect your car in the best possible condition.</p></div>
+ </div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+ <div><div class="kicker">Questions</div><h2 style="margin-top:18px">Good to <em>know.</em></h2></div>
+ <div class="qa">
+  <details open><summary>Do you work on every model of Porsche?<i>+</i></summary><p>Yes. Cascone Auto Sport offers a full range of services for any model Porsche, from general servicing to engine and gearbox building.</p></details>
+  <details><summary>Do you do log book servicing?<i>+</i></summary><p>Yes, log book servicing is one of the workshop's core services, carried out with genuine parts and tools.</p></details>
+  <details><summary>I'm buying a used Porsche. Can you check it first?<i>+</i></summary><p>Yes. Pre-purchase appraisals are available, so you know what you're buying before you commit.</p></details>
+  <details><summary>Can you help me get my car ready for the track?<i>+</i></summary><p>Yes. Services include chassis setup and alignments, brake upgrades, track support and driver coaching.</p></details>
+  <details><summary>Do you build engines and gearboxes?<i>+</i></summary><p>Yes, in a dedicated sealed engine room: road and race engines, gearboxes and differentials, all built in house.</p></details>
+  <details><summary>Where are you?<i>+</i></summary><p>Factory 13/105-115 Cochranes Rd, Moorabbin VIC 3189, about 30 minutes from the CBD.</p></details>
+ </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap bk">
+ <div>
+  <div class="kicker">Book a service</div>
+  <h2 style="margin-top:18px">Leave your details. <em>We'll call you.</em></h2>
+  <form class="form" id="cf" style="margin-top:40px">
+   <div class="two"><div><label for="n">Name</label><input id="n" required></div><div><label for="p">Phone</label><input id="p" required></div></div>
+   <div class="two"><div><label for="m">Model &amp; year</label><input id="m" placeholder="997 Carrera S, 2007"></div><div><label for="s">Service</label><select id="s"></select></div></div>
+   <div><label for="x">Anything we should know?</label><textarea id="x"></textarea></div>
+   <div><button class="btn btn-d">Request a call back <i>→</i></button></div>
+  </form>
+ </div>
+ <div class="info">
+  <div class="row"><span>Workshop</span><b>Factory 13/105-115 Cochranes Rd, Moorabbin VIC 3189</b></div>
+  <div class="row"><span>Phone</span><b><a href="tel:0395550553">03 9555 0553</a></b></div>
+  <div class="row"><span>Mobile</span><b><a href="tel:0409959072">0409 959 072</a></b></div>
+  <div class="row"><span>Email</span><b><a href="mailto:casconeautosport@bigpond.com">casconeautosport@bigpond.com</a></b></div>
+  <div class="map"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=105%20Cochranes%20Rd%2C%20Moorabbin%20VIC%203189&z=15&output=embed"></iframe></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">
+ <div class="fg">
+  <div><div class="logo">Cascone<span style="color:#6f695f">Auto Sport · Moorabbin</span></div><p style="margin-top:18px;max-width:24em">Independent Porsche servicing, performance and motorsport. Opened by Nick Cascone in 2012.</p></div>
+  <div><h4>Road</h4><a href="#services">Log book servicing</a><a href="#services">Repairs</a><a href="#services">Pre-purchase appraisals</a></div>
+  <div><h4>Performance</h4><a href="#services">Upgrades</a><a href="#services">Brakes</a><a href="#services">Engine &amp; gearbox</a></div>
+  <div><h4>Contact</h4><a href="tel:0395550553">03 9555 0553</a><a href="tel:0409959072">0409 959 072</a><a href="mailto:casconeautosport@bigpond.com">Email the workshop</a></div>
+ </div>
+ <div class="legal"><span>© Cascone Auto Sport · Moorabbin, Melbourne</span><span>Concept B by EVRQANO</span></div>
+</div></footer>
+<div class="mbar"><a class="btn btn-d" href="tel:0395550553">Call</a><a class="btn btn-l" style="background:var(--ivory)" href="#book">Book</a></div>
 
 <script>
 (function(){
-const $=id=>document.getElementById(id),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,NS='http://www.w3.org/2000/svg';
-/* tach */
-const A0=-225,A1=45,R=170,C=200,MAX=9000;
-const pol=(a,r)=>[C+r*Math.cos(a*Math.PI/180),C+r*Math.sin(a*Math.PI/180)];
-const arcD=(a,b,r)=>{const[x1,y1]=pol(a,r),[x2,y2]=pol(b,r);return `M${x1} ${y1}A${r} ${r} 0 ${b-a>180?1:0} 1 ${x2} ${y2}`};
-const ang=v=>A0+(A1-A0)*v/MAX;
-$('redz').setAttribute('d',arcD(ang(7500),A1,R));
-const mk=$('marks');for(let v=0;v<=MAX;v+=500){const a=ang(v),big=v%1000===0,[x1,y1]=pol(a,big?150:156),[x2,y2]=pol(a,162);
- const l=document.createElementNS(NS,'line');Object.entries({x1,y1,x2,y2,stroke:v>=7500?'#e2372b':'#8b919a','stroke-width':big?3:1.5}).forEach(([k,w])=>l.setAttribute(k,w));mk.appendChild(l);
- if(big){const[tx,ty]=pol(a,128),t=document.createElementNS(NS,'text');t.setAttribute('x',tx);t.setAttribute('y',ty+6);t.setAttribute('text-anchor','middle');t.setAttribute('fill','#c9ccd1');t.setAttribute('font-size','17');t.setAttribute('font-family','JetBrains Mono');t.setAttribute('font-weight','500');t.textContent=v/1000;mk.appendChild(t)}}
-const st={v:0};
-function draw(){const a=ang(st.v);$('needle').setAttribute('transform',`rotate(${a+90} 200 200)`);$('arc').setAttribute('d',st.v>30?arcD(A0,Math.min(a,ang(7500)),R):'');$('rpm').textContent=Math.round(st.v/10)*10}
-draw();
-const MODES={road:{rpm:3200,items:['Log book servicing','Pre-purchase appraisals','Repairs & factory diagnostics','Modifications & enhancements']},
- track:{rpm:8400,items:['Motorsport services','Track support & driver coaching','Chassis setup & alignments','Race engine & gearbox builds']}};
-function mode(m){document.querySelectorAll('.mode button').forEach(b=>b.classList.toggle('on',b.dataset.m===m));
- $('mlist').innerHTML=MODES[m].items.map(x=>`<li>${x}</li>`).join('');
- if(window.gsap&&!reduce){gsap.from('#mlist li',{x:-14,autoAlpha:0,stagger:.06,duration:.4});
-  gsap.timeline().to(st,{v:m==='track'?9000:4200,duration:.5,ease:'power2.in',onUpdate:draw}).to(st,{v:MODES[m].rpm,duration:.8,ease:'elastic.out(1,.5)',onUpdate:draw})}
- else{st.v=MODES[m].rpm;draw()}}
-document.querySelectorAll('.mode button').forEach(b=>b.onclick=()=>mode(b.dataset.m));
-mode('road');
-// idle shimmer
-if(window.gsap&&!reduce)setInterval(()=>{gsap.to(st,{v:'+='+(Math.random()*160-80),duration:.6,ease:'sine.inOut',onUpdate:draw})},1400);
-
-/* marquee */
-const cats=['Carrera Cup','Australian GT','Australian Radicals','Porsche Club','Historic Touring Cars','V8 Supercars','World Time Attack'];
-const row=cats.map(c=>`<span>${c}<b>/</b></span>`).join('');$('mq').innerHTML=row+row;
-
-/* hoist */
-const H={engine:['Engine','Engine work','Road and race engines built in our dedicated sealed engine room, plus repairs and performance upgrades.',['Engine building, road & race','Performance upgrades','Repairs on every model']],
- brakes:['Brakes','Brake upgrades','Brake upgrades for road and track, fitted with the same care as a race car.',['Brake upgrades','Log book servicing','Genuine parts']],
- chassis:['Chassis','Setup & alignment','Chassis setup and alignments, dialled in for how you actually drive the car.',['Chassis setup & alignments','Track support','Driver coaching']],
- gearbox:['Driveline','Gearbox & diff','Gearboxes and differentials built and rebuilt in house.',['Gearbox building','Differentials','General fabrication']],
- diag:['Diagnostics','Factory diagnostics','Factory diagnostic computers and specialist tools, so the job is done right the first time.',['Factory diagnostics','Pre-purchase appraisals','Modifications & enhancements']]};
-const keys=Object.keys(H);
-$('pick').innerHTML=keys.map(k=>`<button data-k="${k}">${H[k][0]}</button>`).join('');
-function sel(k){document.querySelectorAll('.hs').forEach(h=>h.classList.toggle('on',h.dataset.k===k));document.querySelectorAll('#pick button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
- const d=H[k];$('ck').textContent='Hotspot · '+d[0];$('ch').textContent=d[1];$('cp').textContent=d[2];$('cl').innerHTML=d[3].map(x=>`<li>${x}</li>`).join('');
- if(window.gsap&&!reduce){gsap.fromTo('#card',{autoAlpha:.4,x:12},{autoAlpha:1,x:0,duration:.4,clearProps:'transform'});
-  if(k==='brakes')gsap.fromTo('#wF',{rotation:0},{rotation:360,svgOrigin:'232 330',duration:1,ease:'power3.out'});
-  if(k==='chassis')gsap.fromTo('#carG',{y:0},{y:-6,yoyo:true,repeat:3,duration:.18,ease:'sine.inOut'});
-  if(k==='engine')gsap.fromTo('#carG',{x:0},{x:1.5,yoyo:true,repeat:9,duration:.04})}}
-document.querySelectorAll('.hs').forEach(h=>h.addEventListener('click',()=>{autoH=false;sel(h.dataset.k)}));
-document.querySelectorAll('#pick button').forEach(b=>b.addEventListener('click',()=>{autoH=false;sel(b.dataset.k)}));
-let autoH=true;sel('engine');
-
-$('cf').addEventListener('submit',e=>{e.preventDefault();const body=`Hi Nick,\n\nPlease call me back.\n\nName: ${$('n').value}\nPhone: ${$('p').value}\nCar: ${$('m').value||'-'}\nNeed: ${$('s').value}`;
- location.href=`mailto:casconeautosport@bigpond.com?subject=${encodeURIComponent('Call back: '+$('s').value)}&body=${encodeURIComponent(body)}`});
-
+const $=id=>document.getElementById(id),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const SV=[['Road','Log book servicing','Servicing to schedule for every model, with genuine parts and tools.'],
+ ['Road','Repairs','Big or small, diagnosed with factory equipment and fixed in house.'],
+ ['Road','Pre-purchase appraisals','A specialist look over the car before you buy it.'],
+ ['Performance','Modifications & enhancements','Considered upgrades that suit the way you drive.'],
+ ['Performance','Brake upgrades','More stopping power for road and track.'],
+ ['Performance','Chassis setup & alignment','Dialled in by people who set up race cars.'],
+ ['Race','Engine & gearbox building','Road and race engines, gearboxes and diffs, in the sealed engine room.'],
+ ['Race','Motorsport services','Race cars built, maintained and run.'],
+ ['Race','Track support & coaching','Support at the circuit, plus driver coaching.']];
+const SVP=['service3b.jpg','service1b.jpg','prepurchase1b.jpg','modifications1b.jpg','brake1b.jpg','chassis2b.jpg','motor2b.jpg','track1b.jpg','track3b.jpg'];
+$('svc').innerHTML=SV.map((s,i)=>`<div class="sv" data-rv><div class="ph"><img loading="lazy" src="https://www.casconeautosport.com.au/wp-content/uploads/2014/09/${SVP[i]}" alt="${s[1]} at Cascone Auto Sport"></div><span class="grp">${s[0]}</span><div class="no">${String(i+1).padStart(2,'0')}</div><h3>${s[1]}</h3><p>${s[2]}</p></div>`).join('');
+const RP=[['service1b.jpg','Classic 911s','Outside the workshop',0],['motor1big.jpg','Prototype race car','Race day',1],['track1b.jpg','Cup car','At the circuit',0],['chassis1b.jpg','On the hoists','In the workshop',0],['track3b.jpg','In the pits','Track support',0],['prepurchase2b.jpg','997 Carrera','Pre-purchase',0],['service3b.jpg','In for service','Road',0],['brake2b.jpg','Brake upgrade','Performance',1],['modifications2b.jpg','Modifications','Performance',1]];
+const trk=$('trk');RP.forEach(([f,t,k,tall])=>{const e=document.createElement('figure');e.className='fr'+(tall?' t':'');e.innerHTML=`<img loading="lazy" src="https://www.casconeautosport.com.au/wp-content/uploads/2014/09/${f}" alt="${t}, Cascone Auto Sport"><i class="wipe"></i><figcaption><small>${k}</small>${t}</figcaption>`;
+ e.addEventListener('click',()=>{$('lbim').src=e.querySelector('img').src;$('lbim').alt=t;$('lbt').textContent=t;$('lbx').classList.add('on')});trk.appendChild(e)});
+const lbx=$('lbx'),lbc=()=>lbx.classList.remove('on');$('lbc').onclick=lbc;lbx.addEventListener('click',e=>{if(e.target===lbx)lbc()});addEventListener('keydown',e=>{if(e.key==='Escape')lbc()});
+window.__rU=p=>{$('rpb').style.transform='scaleX('+p+')';$('rcn').textContent=String(Math.min(RP.length,1+Math.round(p*(RP.length-1)))).padStart(2,'0')+' / '+String(RP.length).padStart(2,'0')};
+trk.addEventListener('scroll',()=>window.__rU(trk.scrollLeft/((trk.scrollWidth-trk.clientWidth)||1)),{passive:true});
+if(matchMedia('(max-width:980px)').matches)$('rhint').textContent='Swipe';
+$('s').innerHTML=SV.map(s=>`<option>${s[1]}</option>`).join('');
+const G=[['Due for a service','Log book servicing','Keep it on schedule with a log book service, carried out with genuine parts and specialist tools.',['Log book servicing, any model','Genuine parts and tools','Factory diagnostics'],'Log book servicing'],
+ ['Something feels wrong','Diagnosis & repair','Factory diagnostic equipment and specialist tools find the problem, and the repair is done in house.',['Factory diagnostic computer and tools','Repairs, big or small','Handled in house'],'Repairs'],
+ ['Thinking of buying one','Pre-purchase appraisal','Have a Porsche specialist look the car over before you commit.',['Independent pre-purchase appraisal','Know what you are buying','Any model'],'Pre-purchase appraisals'],
+ ['Want more from it','Performance upgrades','Modifications and enhancements, brake upgrades and chassis setup, done by a workshop that builds race cars.',['Modifications & enhancements','Brake upgrades','Chassis setup & alignments'],'Modifications & enhancements'],
+ ['Heading to the track','Track support','From setup to support at the circuit, plus driver coaching.',['Track support & driver coaching','Chassis setup & alignments','Brake upgrades'],'Track support & coaching']];
+$('opts').innerHTML=G.map((g,i)=>`<button class="opt" data-i="${i}">${g[0]}<small>0${i+1}</small></button>`).join('');
+function pick(i){document.querySelectorAll('.opt').forEach((b,k)=>b.classList.toggle('on',k===i));const g=G[i];
+ $('an').textContent='0'+(i+1);$('ah').textContent=g[1];$('ap').textContent=g[2];$('al').innerHTML=g[3].map(x=>`<li>${x}</li>`).join('');
+ $('ab').onclick=()=>{$('s').value=g[4]};
+ if(window.gsap&&!reduce)gsap.fromTo('#ans>*:not(.n)',{y:14,autoAlpha:0},{y:0,autoAlpha:1,stagger:.05,duration:.5,ease:'power2.out'})}
+document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>pick(+b.dataset.i));pick(0);
+const R=['Carrera Cup','Australian GT','Australian Radicals','Porsche Club','Historic Touring Cars','V8 Supercars','World Time Attack'];
+$('series').innerHTML=R.map((r,i)=>`<div><b style="font-weight:500">${r}</b><span>Race cars prepared &amp; run</span></div>`).join('');
+$('cf').addEventListener('submit',e=>{e.preventDefault();const body=`Hi Nick,\n\nPlease call me back.\n\nName: ${$('n').value}\nPhone: ${$('p').value}\nCar: ${$('m').value||'-'}\nService: ${$('s').value}\n\n${$('x').value}`;
+ location.href=`mailto:casconeautosport@bigpond.com?subject=${encodeURIComponent('Booking: '+$('s').value)}&body=${encodeURIComponent(body)}`});
+// dust in engine room
+const d=$('dust');for(let i=0;i<26;i++){const c=document.createElementNS('http://www.w3.org/2000/svg','circle');c.setAttribute('cx',Math.random()*400);c.setAttribute('cy',Math.random()*500);c.setAttribute('r',Math.random()*1.6+.4);c.setAttribute('opacity',Math.random()*.6+.2);d.appendChild(c)}
 if(!window.gsap||reduce)return;
 gsap.registerPlugin(ScrollTrigger);
-const lenis=new Lenis({lerp:.1});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=a.getAttribute('href');if(t.length>1&&document.querySelector(t)){e.preventDefault();lenis.scrollTo(t,{offset:-70})}}));
-gsap.from('h1 .ln>span',{yPercent:110,duration:1,stagger:.12,ease:'power4.out'});
-gsap.from('.hero .eyebrow,.hero .lede',{y:22,autoAlpha:0,duration:.9,stagger:.08,delay:.35,ease:'power3.out'});
-gsap.from('#carG',{x:-900,duration:1.6,ease:'power3.out',scrollTrigger:{trigger:'.bay',start:'top 75%'}});
-ScrollTrigger.create({trigger:'.bay',start:'top 60%',once:true,onEnter:()=>{let i=0;const iv=setInterval(()=>{if(!autoH){clearInterval(iv);return}i=(i+1)%keys.length;sel(keys[i])},3200)}});
-gsap.utils.toArray('.card,.facts div,.cf').forEach(el=>gsap.from(el,{y:30,autoAlpha:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
+
+ScrollTrigger.matchMedia({'(min-width:981px)':()=>{const d=()=>trk.scrollWidth-innerWidth+innerWidth*.04;
+ const tw=gsap.to(trk,{x:()=>-d(),ease:'none',scrollTrigger:{trigger:'#reel',start:'top top',end:()=>'+='+d(),pin:true,scrub:.6,invalidateOnRefresh:true,onUpdate:st=>window.__rU(st.progress)}});
+ gsap.utils.toArray('.fr').forEach(f=>{gsap.fromTo(f.querySelector('img'),{xPercent:-4},{xPercent:4,ease:'none',scrollTrigger:{trigger:f,containerAnimation:tw,start:'left right',end:'right left',scrub:true}});
+  gsap.to(f.querySelector('.wipe'),{scaleX:0,duration:1,ease:'power4.inOut',scrollTrigger:{trigger:f,containerAnimation:tw,start:'left 90%'}})})},
+ '(max-width:980px)':()=>{gsap.utils.toArray('.fr .wipe').forEach((w,i)=>gsap.to(w,{scaleX:0,duration:1,delay:i<2?i*.15:0,ease:'power4.inOut',scrollTrigger:{trigger:'#reel',start:'top 65%'}}))}});
+gsap.utils.toArray('.sv .ph').forEach(ph=>gsap.from(ph,{clipPath:'inset(0 0 100% 0)',duration:1.2,ease:'power4.out',scrollTrigger:{trigger:ph,start:'top 90%'}}));
+gsap.fromTo('.portrait img.real',{scale:1.15},{scale:1,ease:'none',scrollTrigger:{trigger:'.portrait',start:'top bottom',end:'bottom top',scrub:true}});
+const lenis=new Lenis({lerp:.09});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=a.getAttribute('href');if(t.length>1&&document.querySelector(t)){e.preventDefault();lenis.scrollTo(t,{offset:-80})}}));
+gsap.from('h1 .ln>span',{yPercent:110,duration:1.3,stagger:.12,ease:'power4.out'});
+gsap.from('.hero .meta>*,.hero .kicker',{y:24,autoAlpha:0,duration:1,stagger:.1,delay:.4,ease:'power3.out'});
+gsap.from('#car',{x:-1300,duration:2,delay:.2,ease:'power3.out'});
+gsap.from(['#wF','#wR'],{rotation:-720,svgOrigin:(i)=>i?'900 404':'380 404',duration:2,delay:.2,ease:'power3.out'});
+gsap.to('#sw',{attr:{x:1400},duration:2.4,repeat:-1,repeatDelay:3.5,ease:'power2.inOut',delay:2.2});
+gsap.to('#car',{y:-30,ease:'none',scrollTrigger:{trigger:'#plate',start:'top 60%',end:'bottom top',scrub:true}});
+gsap.from('.trust div',{y:20,autoAlpha:0,stagger:.08,duration:.8,scrollTrigger:{trigger:'.trust',start:'top 92%'}});
+gsap.utils.toArray('[data-rv],.st,.qa details,.series div,.intro .big,.cols p').forEach(el=>gsap.from(el,{y:30,autoAlpha:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
+gsap.to('#dust circle',{y:()=>-40-Math.random()*60,x:()=>Math.random()*30-15,duration:()=>6+Math.random()*6,repeat:-1,yoyo:true,ease:'sine.inOut'});
 })();
 </script>
 <script>(function(){var b=document.querySelector('.mbar'),h=document.querySelector('.hero');if(!b)return;if(!h||!('IntersectionObserver' in window)){b.classList.add('on');return}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting)},{threshold:0.02}).observe(h)})();</script>
