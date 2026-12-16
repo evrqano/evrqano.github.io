@@ -166,13 +166,48 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  .hero{padding:36px 0 60px}section{padding:80px 0}
  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}.mbar a{flex:1;justify-content:center}
 }
+
+/* rally car */
+.rally{position:relative;padding:0;overflow:hidden;background:#0b0c0d}
+.rhero{position:relative;height:min(92vh,820px);overflow:hidden}
+.rhero img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;filter:saturate(1.05) contrast(1.05)}
+.rhero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,12,13,.15) 30%,rgba(11,12,13,.92)),linear-gradient(90deg,rgba(11,12,13,.7),transparent 60%)}
+.rcap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding-bottom:64px}
+.rcap h2{font-size:clamp(44px,7vw,104px)}
+.rcap p{max-width:34em;color:#d6d4ce;font-size:17px;margin-top:14px}
+.stage{position:absolute;top:28px;right:4vw;z-index:2;font-family:var(--mono,monospace);font-size:12px;letter-spacing:.14em;color:#fff;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.2);padding:8px 12px;border-radius:8px;backdrop-filter:blur(6px)}
+.stage b{color:var(--or)}
+.rgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:70px 0 100px}
+.rcard{border-radius:20px;overflow:hidden;position:relative;aspect-ratio:5/3;background:#111}
+.rcard img{width:100%;height:100%;object-fit:cover;display:block}
+.rcard span{position:absolute;left:14px;bottom:12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;background:var(--or);color:#111;padding:6px 10px;border-radius:6px}
+.rlist{border:1px solid var(--line);border-radius:20px;padding:30px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.rlist div{display:flex;gap:14px;align-items:flex-start}
+.rlist i{font-style:normal;color:var(--or);font-weight:800;font-family:var(--cond);font-size:22px;line-height:1.1;min-width:34px}
+.rlist b{display:block;font-size:17px}.rlist span{color:var(--mute);font-size:15px}
+/* faq */
+.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.fq details{border-bottom:1px solid var(--line);overflow:hidden}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;padding:20px 0;font-weight:600;font-size:18px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary i{flex:none;font-style:normal;color:var(--or);width:16px;text-align:center;font-weight:800;transition:transform .3s}
+.fq details[open] summary i{transform:rotate(45deg)}
+.fq details p{padding:0 0 20px;color:#a9a8a3;max-width:42em}
+.mapt{margin-top:22px;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);filter:grayscale(1) invert(.92) contrast(.9)}
+.mapt iframe{width:100%;height:100%;border:0;display:block}
+footer.big{border-top:1px solid var(--line);padding:60px 0 110px;color:var(--mute);font-size:14px}
+footer.big .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+footer.big h4{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin-bottom:14px}
+footer.big .fg a{display:block;margin-bottom:8px}footer.big .fg a:hover{color:var(--fg)}
+footer.big .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px}
+@media (max-width:960px){.rhero{height:78vh}.rgrid{grid-template-columns:minmax(0,1fr);padding:40px 0 70px}.fq{grid-template-columns:minmax(0,1fr);gap:30px}.fq summary{font-size:16.5px}.fq>div,.fq details{min-width:0}footer.big .fg{grid-template-columns:repeat(2,minmax(0,1fr))}.stage{top:16px}}
 </style>
 </head>
 <body>
 <div class="concept">Concept preview made by EVRQANO for Tayell Automotive. Not the official website.</div>
 <nav><div class="wrap">
  <a href="#top" class="logo">Tayell <b>Automotive</b><small>Road &amp; Rally Centre</small></a>
- <div class="links"><a href="#services">Services</a><a href="#john">About John</a><a href="#contact">Contact</a></div>
+ <div class="links"><a href="#services">Services</a><a href="#john">About John</a><a href="#rally">Rally car</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></div>
  <a class="btn btn-o" href="tel:0395795529">(03) 9579 5529</a>
 </div></nav>
 
@@ -214,9 +249,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <p style="color:#a9a8a3;margin-top:18px;font-size:17px">John Rawson has more than 30 years of mechanical experience and strong ties to the rallying community, where he's competed regularly for nearly 40 years. That's a deep understanding of what makes a car tick. He'd rather win work from satisfied customers than from advertising, and his priority is getting you back behind the wheel.</p>
  </div>
  <div>
-  <div class="eyebrow">Years in the seat</div>
+  <div class="eyebrow">Years on the tools</div>
   <div class="odo" id="odo"><span>0</span><span>0</span><span>0</span><span class="u">+</span></div>
   <p style="color:var(--mute);font-size:14px;margin-top:12px">Mechanical experience, counting.</p>
+ </div>
+</div></section>
+
+<section class="rally" id="rally">
+ <div class="rhero"><img src="https://irp.cdn-website.com//436cb894/import/clib/tayellautomotive_net_au/dms3rep/multi/opt/201409271015470_srcset-large-900x675-1104w.jpg" alt="The Tayell Automotive rally car on a dirt stage"><div class="stage">STAGE <b>01</b> · TAYELL AUTOMOTIVE</div>
+  <div class="rcap"><div class="wrap"><div class="eyebrow">The rally car</div><h2 style="margin-top:12px">Built here. <em>Driven hard.</em></h2><p>John has competed regularly in rallying for nearly 40 years. The same workshop that services your daily driver builds, prepares and maintains the Tayell rally car.</p></div></div></div>
+ <div class="wrap rgrid">
+  <div class="rcard" data-rv><img loading="lazy" src="https://irp.cdn-website.com//436cb894/import/clib/tayellautomotive_net_au/dms3rep/multi/opt/IMAG0541_srcset-large-488x292-535w.jpg" alt="The Tayell rally car at the workshop"><span>Tayell · 32</span></div>
+  <div class="rlist" data-rv>
+   <div><i>01</i><div><b>Rally car build &amp; preparation</b><span>Builds, prep and ongoing maintenance for competition cars.</span></div></div>
+   <div><i>02</i><div><b>Roll-over protection</b><span>Fabrication of special components, including roll-over protection.</span></div></div>
+   <div><i>03</i><div><b>Street car builds</b><span>Street car building and modification.</span></div></div>
+   <div><i>04</i><div><b>Suspension &amp; wiring</b><span>Suspension upgrades and specialist electrical wiring and lighting.</span></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="faq"><div class="wrap fq">
+ <div><div class="eyebrow">Questions</div><h2 style="margin-top:14px">Good <em>to know.</em></h2></div>
+ <div>
+  <details open><summary>Do you work on all makes and models?<i>+</i></summary><p>Yes. Tayell Automotive services and repairs all makes and models, from log book services to major repairs and restorations.</p></details>
+  <details><summary>Do you only work on rally cars?<i>+</i></summary><p>No. Most work is everyday servicing and repairs: log book services, brakes, clutches, diffs and exhausts. The rally experience just means John knows what makes a car tick.</p></details>
+  <details><summary>Can you build or prepare a rally car?<i>+</i></summary><p>Yes: rally car build, preparation and maintenance, including fabrication of roll-over protection and other special components.</p></details>
+  <details><summary>What if my car needs something you don't do?<i>+</i></summary><p>Through a network of specialist providers, Tayell can look after everything your car needs through one location.</p></details>
+  <details><summary>Who will work on my car?<i>+</i></summary><p>John Rawson, with more than 30 years of mechanical experience. You speak to him directly about what you need.</p></details>
  </div>
 </div></section>
 
@@ -230,6 +290,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
    <div class="row"><span>Email</span><b><a href="mailto:tayell@bigpond.net.au">tayell@bigpond.net.au</a></b></div>
    <div class="row"><span>Hours</span><b>Mon–Sat 8am–5pm<br><span class="status" id="status"><i></i><em style="font-style:normal" id="st">…</em></span></b></div>
   </div>
+  <div class="mapt"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=3%20Griffith%20Ave%2C%20Bentleigh%20East%20VIC%203165&z=15&output=embed"></iframe></div>
  </div>
  <form class="cf" id="cf">
   <div class="two"><div><label for="n">Name</label><input id="n" required></div><div><label for="p">Phone</label><input id="p" required></div></div>
@@ -239,7 +300,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  </form>
 </div></section>
 
-<footer><div class="wrap"><span>© Tayell Automotive · Bentleigh East</span><span>Concept preview by EVRQANO</span></div></footer>
+<footer class="big"><div class="wrap"><div class="fg">
+ <div><div style="font-weight:800;font-size:22px;color:var(--fg);letter-spacing:.02em">TAYELL <span style="color:var(--or)">AUTOMOTIVE</span></div><p style="margin-top:12px;max-width:26em">Servicing, repairs and rally car builds for all makes and models in Bentleigh East.</p></div>
+ <div><h4>Servicing</h4><a href="#services">Log book services</a><a href="#services">Brakes &amp; clutches</a><a href="#services">Diffs &amp; exhausts</a></div>
+ <div><h4>Specialist</h4><a href="#services">Suspension</a><a href="#services">Wiring &amp; lighting</a><a href="#rally">Rally &amp; street builds</a></div>
+ <div><h4>Contact</h4><a href="#contact">3 Griffith Ave, Bentleigh East</a><a href="tel:0395795529">(03) 9579 5529</a><a href="mailto:tayell@bigpond.net.au">Email John</a></div>
+</div><div class="legal"><span>© Tayell Automotive</span><span>Concept preview by EVRQANO</span></div></div></footer>
 <div class="mbar"><a class="btn btn-o" href="tel:0395795529">Call John</a><a class="btn btn-g" style="background:var(--asph)" href="#contact">Book</a></div>
 
 <script>
@@ -293,6 +359,10 @@ gsap.timeline({delay:.4}).to('#road',{strokeDashoffset:0,duration:1.6,ease:'powe
  .to(o,{f:1,duration:11,ease:'none',repeat:-1,repeatDelay:1.5,onUpdate:()=>place(o.f)});
 gsap.utils.toArray('[data-rv]').forEach((el,i)=>gsap.from(el,{y:30,autoAlpha:0,duration:.7,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
 // odometer: 0030 (years of mechanical experience)
+gsap.fromTo('.rhero img',{yPercent:-6,scale:1.08},{yPercent:6,scale:1,ease:'none',scrollTrigger:{trigger:'.rhero',start:'top bottom',end:'bottom top',scrub:true}});
+gsap.from('.rcap h2,.rcap p,.rcap .eyebrow',{y:40,autoAlpha:0,stagger:.1,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.rhero',start:'top 55%'}});
+gsap.from('.stage',{x:60,autoAlpha:0,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'.rhero',start:'top 70%'}});
+gsap.from('.rlist>div',{x:-24,autoAlpha:0,stagger:.1,duration:.6,scrollTrigger:{trigger:'.rlist',start:'top 85%'}});
 ScrollTrigger.create({trigger:'#odo',start:'top 85%',once:true,onEnter:()=>{const c={v:0};gsap.to(c,{v:30,duration:2.2,ease:'power2.out',onUpdate:()=>{const s=String(Math.round(c.v)).padStart(3,'0');[...$('odo').children].slice(0,3).forEach((sp,k)=>sp.textContent=s[k])}})}});
 })();
 </script>
