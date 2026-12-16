@@ -177,13 +177,46 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}.mbar a{flex:1;justify-content:center}
 }
 @media (max-width:520px){.svc{grid-template-columns:minmax(0,1fr)}.tab{font-size:13px}.cap{flex-direction:column;align-items:flex-start}}
+
+/* fix finder */
+.ff{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{padding:11px 18px;border-radius:999px;border:1.5px solid rgba(42,29,21,.2);background:var(--paper);font-weight:600;font-size:14.5px;transition:background .2s,color .2s,border-color .2s}
+.chip[aria-pressed="true"]{background:var(--brown);color:var(--cream);border-color:var(--brown)}
+.ticket{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px;box-shadow:0 30px 60px -40px rgba(42,29,21,.5)}
+.ticket small{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--tan);font-weight:700}
+.ticket h3{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.05;margin:10px 0 12px}
+.ticket p{color:#5d4f44}
+.ticket ul{list-style:none;margin-top:20px;border-top:1px dashed rgba(42,29,21,.2)}
+.ticket li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px dashed rgba(42,29,21,.2);font-size:15px}
+.ticket li span{color:var(--mute)}.ticket li b{text-align:right}
+.facts4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:70px}
+.facts4 div{border-top:2px solid var(--brown);padding-top:16px}
+.facts4 b{font-family:var(--serif);font-size:36px;font-weight:400;display:block;line-height:1}
+.facts4 span{color:var(--mute);font-size:14.5px}
+/* faq */
+.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.fq details{border-bottom:1px solid var(--line);overflow:hidden}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;padding:20px 0;font-weight:600;font-size:17.5px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary i{flex:none;font-style:normal;color:var(--tan);font-size:22px;line-height:1;width:16px;text-align:center;transition:transform .3s}
+.fq details[open] summary i{transform:rotate(45deg)}
+.fq details p{padding:0 0 20px;color:#5d4f44;max-width:40em}
+.mapb{margin-top:22px;aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.mapb iframe{width:100%;height:100%;border:0;display:block}
+footer.big{background:var(--brown);color:#bfae9c;padding:60px 0 110px;font-size:14px}
+footer.big .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+footer.big h4{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:14px}
+footer.big .fg a{display:block;margin-bottom:8px}footer.big .fg a:hover{color:var(--cream)}
+footer.big .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:44px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12.5px}
+@media (max-width:960px){.fq summary{font-size:16px;overflow-wrap:anywhere}.fq summary span{min-width:0}.ff,.fq{grid-template-columns:minmax(0,1fr);gap:32px}.facts4,footer.big .fg{grid-template-columns:repeat(2,minmax(0,1fr))}.fq>div,.fq details{min-width:0}}
 </style>
 </head>
 <body>
 <div class="concept">Concept preview made by EVRQANO for Bayside Shoe Care. Not the official website.</div>
 <nav><div class="wrap">
  <a href="#top" class="logo"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9a35a" stroke-width="1.8" stroke-linecap="round"><path d="M3 16h13a5 5 0 005-5V9l-6 1-3-4-4 2-5 1z"/><path d="M3 19h18"/></svg></i><span>Bayside Shoe Care<small>Sandringham · since 2008</small></span></a>
- <div class="links"><a href="#bench">Repairs</a><a href="#airline">Airline damage</a><a href="#services">Services</a><a href="#visit">Visit</a></div>
+ <div class="links"><a href="#bench">Repairs</a><a href="#airline">Airline damage</a><a href="#finder">Suitcases</a><a href="#services">Services</a><a href="#faq">FAQ</a><a href="#visit">Visit</a></div>
  <a class="btn btn-b" href="tel:0395984880">(03) 9598 4880</a>
 </div></nav>
 
@@ -275,6 +308,34 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  </div>
 </div></section>
 
+<section id="finder"><div class="wrap">
+ <div class="ff">
+  <div>
+   <div class="eyebrow">Suitcase repairs</div>
+   <h2 style="margin-top:14px">What's broken <em>on your bag?</em></h2>
+   <p class="lede" style="margin-bottom:0">Tap the problem to see how we handle it. Every repair uses genuine parts, and we're an authorised repair centre for most major luggage brands.</p>
+   <div class="chips" id="chips">
+    <button class="chip" aria-pressed="true" data-k="wheel">Wheel</button>
+    <button class="chip" aria-pressed="false" data-k="handle">Handle</button>
+    <button class="chip" aria-pressed="false" data-k="zip">Zip</button>
+    <button class="chip" aria-pressed="false" data-k="shell">Cracked shell</button>
+    <button class="chip" aria-pressed="false" data-k="lock">TSA lock</button>
+    <button class="chip" aria-pressed="false" data-k="fabric">Torn fabric</button>
+   </div>
+  </div>
+  <div class="ticket" id="ticket" aria-live="polite">
+   <small>Repair ticket</small><h3 id="tkT"></h3><p id="tkP"></p>
+   <ul><li><span>Parts</span><b>Genuine</b></li><li><span>Typical turnaround</span><b>3–7 business days</b></li><li><span>Warranty</span><b>Typically 6 months</b></li><li><span>Quote</span><b>In person, after inspection</b></li></ul>
+  </div>
+ </div>
+ <div class="facts4">
+  <div><b>2008</b><span>Repairing in Sandringham since</span></div>
+  <div><b>6 mo</b><span>Typical warranty on parts &amp; workmanship</span></div>
+  <div><b>3–7</b><span>Business days for most repairs</span></div>
+  <div><b>Rush</b><span>Possible for a fee, depending on parts</span></div>
+ </div>
+</div></section>
+
 <section id="services"><div class="wrap">
  <div class="head"><div class="eyebrow">Everything we fix</div><h2 style="margin-top:14px">One shop. <em>A lot of fixes.</em></h2></div>
  <div class="svc">
@@ -289,6 +350,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  </div>
 </div></section>
 
+<section id="faq" style="padding-top:0"><div class="wrap fq">
+ <div><div class="eyebrow">Questions</div><h2 style="margin-top:14px">Before you <em>come in.</em></h2></div>
+ <div>
+  <details open><summary>How do I get a quote for an airline damage claim?<i>+</i></summary><p>Bring the bag to the shop. Quotes have to be done in person so the damage can be inspected properly, and there's a $20 fee. Many airlines use the quote to approve the repair or your compensation.</p></details>
+  <details><summary>How long do repairs take?<i>+</i></summary><p>Usually 3 to 7 business days, depending on the damage and the parts needed. You'll get an estimate once the bag has been assessed.</p></details>
+  <details><summary>Can you fix a bag that isn't under warranty?<i>+</i></summary><p>Yes. Non-warranty repairs get the same service and genuine parts.</p></details>
+  <details><summary>Do you repair brands you're not authorised for?<i>+</i></summary><p>Yes. We still use genuine parts and aim for the same standard.</p></details>
+  <details><summary>Is there a warranty on the repair?<i>+</i></summary><p>Typically 6 months on parts and workmanship, though it can vary with the type of repair.</p></details>
+  <details><summary>Can I get it done faster?<i>+</i></summary><p>Rush repairs may be possible for an extra fee, depending on parts and how complex the job is. Ask at the counter.</p></details>
+  <details><summary>Do you pick up or deliver?<i>+</i></summary><p>No. Repairs and assessments are all done in person at the shop, opposite Bendigo Bank on Station Street.</p></details>
+  <details><summary>Should I try to fix it myself?<i>+</i></summary><p>Some small fixes are possible, but a DIY repair can void what's left of your luggage warranty, so it's worth asking first.</p></details>
+ </div>
+</div></section>
+
 <section id="visit" style="padding-top:0"><div class="wrap visit">
  <div>
   <div class="head" style="margin-bottom:24px"><div class="eyebrow">Visit</div><h2 style="margin-top:14px">Opposite <em>Bendigo Bank.</em></h2><p>Drop your repair in at the counter, or call ahead with a question.</p></div>
@@ -297,6 +372,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
    <div class="row"><span>Phone</span><b><a href="tel:0395984880">(03) 9598 4880</a></b></div>
    <div class="row"><span>Email</span><b><a href="mailto:info@baysideshoecare.com.au">info@baysideshoecare.com.au</a></b></div>
   </div>
+  <div class="mapb"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=78%20Station%20St%2C%20Sandringham%20VIC%203191&z=16&output=embed"></iframe></div>
   <div class="street"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#c9a35a" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>On the Station Street shopping strip in Sandringham, across from Bendigo Bank.</span></div>
  </div>
  <div class="hours" data-rv>
@@ -305,12 +381,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  </div>
 </div></section>
 
-<footer><div class="wrap"><span>© Bayside Shoe Care · 78 Station St, Sandringham</span><span>Concept preview by EVRQANO</span></div></footer>
+<footer class="big"><div class="wrap"><div class="fg">
+ <div><div style="font-family:var(--serif);font-size:24px;color:var(--cream)">Bayside Shoe Care</div><p style="margin-top:12px;max-width:26em">Shoe, luggage, key and watch repairs on Station Street, Sandringham, since 2008.</p></div>
+ <div><h4>Repairs</h4><a href="#bench">Shoes &amp; boots</a><a href="#finder">Suitcases</a><a href="#services">Handbags &amp; leather</a><a href="#services">Watches</a></div>
+ <div><h4>Keys &amp; more</h4><a href="#services">Car keys</a><a href="#services">House keys</a><a href="#services">Garage remotes</a><a href="#services">Engraving</a></div>
+ <div><h4>Visit</h4><a href="#visit">78 Station St, Sandringham</a><a href="tel:0395984880">(03) 9598 4880</a><a href="mailto:info@baysideshoecare.com.au">Email us</a></div>
+</div><div class="legal"><span>© Bayside Shoe Care</span><span>Concept preview by EVRQANO</span></div></div></footer>
 <div class="mbar"><a class="btn btn-b" href="tel:0395984880">Call the shop</a><a class="btn btn-o" style="background:var(--cream)" href="#visit">Directions</a></div>
 
 <script>
 (function(){
 const $=id=>document.getElementById(id),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// fix finder
+const FX={wheel:['Worn or broken wheels','Worn, jammed or snapped wheels are replaced with genuine parts so the bag rolls straight again.'],
+handle:['Trolley & carry handles','Stuck or broken trolley handles and fixed carry handles, repaired or replaced with genuine parts.'],
+zip:['Broken zips','Split or broken zippers repaired, so the bag closes properly again.'],
+shell:['Cracked hard shells','Cracks in hard-case luggage repaired to restore the shell\'s structural strength.'],
+lock:['TSA locks & hardware','Damaged TSA-approved locks and forgotten combinations, plus hinges, clasps, buckles and snaps.'],
+fabric:['Rips & tears','Rips, tears and worn areas in fabric and leather repaired to restore the look and the function.']};
+function setFx(k){$('tkT').textContent=FX[k][0];$('tkP').textContent=FX[k][1];document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c.dataset.k===k));
+ if(!reduce&&window.gsap)gsap.fromTo('#ticket',{y:8,opacity:.6},{y:0,opacity:1,duration:.5,ease:'back.out(2)'})}
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>setFx(c.dataset.k)));setFx('wheel');
 // watch ticks
 const tk=$('ticks');for(let i=0;i<12;i++){const a=i*30*Math.PI/180,l=document.createElementNS('http://www.w3.org/2000/svg','line');
  l.setAttribute('x1',200+70*Math.sin(a));l.setAttribute('y1',150-70*Math.cos(a));l.setAttribute('x2',200+(i%3?76:80)*Math.sin(a));l.setAttribute('y2',150-(i%3?76:80)*Math.cos(a));tk.appendChild(l)}
