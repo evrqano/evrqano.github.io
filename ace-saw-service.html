@@ -175,12 +175,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 }
 
 /* workshop photos */
-.mos{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:10px;margin-top:46px}
+.mos{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:190px;gap:10px;margin-top:46px}
 .mo{position:relative;border-radius:14px;overflow:hidden;background:#0c0d0f;cursor:zoom-in;margin:0;isolation:isolate}
 .mo.big{grid-column:span 3;grid-row:span 2}.mo.wide{grid-column:span 3}.mo.sm{grid-column:span 2}
-.mo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.15) brightness(.85);transform:scale(1.04);transition:filter .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.mo::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(255,197,61,.42),rgba(215,50,42,.28));mix-blend-mode:multiply;transition:opacity .6s;pointer-events:none}
-.mo:hover img,.mo:focus-visible img,.mo.on img{filter:none;transform:scale(1.1)}
+.mo img{width:100%;height:100%;object-fit:cover;display:block;filter:contrast(1.1) saturate(.92) brightness(.9);transform:scale(1.04);transition:filter .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.mo::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(160deg,rgba(255,197,61,.18),rgba(18,20,23,.55));transition:opacity .6s;pointer-events:none}
+.mo::after{content:"";position:absolute;inset:0;z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");mix-blend-mode:overlay;opacity:.3;pointer-events:none;box-shadow:inset 0 0 90px 10px rgba(0,0,0,.5)}
+.mo:hover img,.mo:focus-visible img,.mo.on img{filter:contrast(1.08) saturate(1.1);transform:scale(1.08)}
 .mo:hover::before,.mo:focus-visible::before,.mo.on::before{opacity:0}
 .mo figcaption{position:absolute;left:12px;bottom:10px;z-index:2;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.55);padding:4px 9px;border-radius:6px}
 .mo .scan{position:absolute;left:0;right:0;top:0;height:2px;z-index:2;background:var(--y);box-shadow:0 0 18px 4px rgba(255,197,61,.6);opacity:0;pointer-events:none}
@@ -215,7 +216,6 @@ footer.big .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
 .yrs .ev{position:absolute;top:0;transform:translateX(-50%);font-size:13px;color:#c9ced4;text-align:center;width:150px;line-height:1.35}
 .yrs .ev b{display:block;font-family:var(--mono);color:var(--y);font-size:12px;font-weight:500}
 @media (max-width:960px){.mos{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:130px}.mo.big{grid-column:span 2;grid-row:span 2}.mo.wide{grid-column:span 2}.mo.sm{grid-column:span 1}.mo:last-child{grid-column:span 2}
- .mo img{filter:none}.mo::before{opacity:0}
  .st4,.fq{grid-template-columns:minmax(0,1fr)}.fq{gap:30px}.fq summary{font-size:16.5px}.fq>div,.fq details{min-width:0}footer.big .fg{grid-template-columns:repeat(2,minmax(0,1fr))}
  .yrs .ev{width:100px;font-size:11.5px}}
 </style>
@@ -262,7 +262,7 @@ footer.big .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
  </div>
  <p style="color:var(--mute);font-size:14px;margin-top:18px">Plus precision Japanese CNC surface grinders and British cylindrical grinders.</p>
  <div class="mos" id="shop"></div>
- <p style="color:var(--mute);font-size:13px;margin-top:14px;font-family:var(--mono)">Photos: Ace Saw Service's own workshop and STIHL shop. Hover or tap to see in colour.</p>
+ <p style="color:var(--mute);font-size:13px;margin-top:14px;font-family:var(--mono)">Photos: Ace Saw Service's own workshop and STIHL shop. Tap any photo to see it larger.</p>
 </div></section>
 
 <section id="family" style="background:var(--bg2)"><div class="wrap fam">
@@ -396,9 +396,7 @@ const yrs=$('yrs');[1965,1980,1995,2010,2026].forEach(y=>{const x=(y-1965)/(2026
 [[0,'1965','Terry Titchener founds Ace Saws','translateX(0);text-align:left'],[50,'40+ years','A STIHL dealer','translateX(-50%)'],[100,'2026','60 years, still family-run','translateX(-100%);text-align:right']].forEach(([x,b,t,tf])=>yrs.insertAdjacentHTML('beforeend',`<div class="ev" style="left:${x}%;transform:${tf}"><b>${b}</b>${t}</div>`));
 yrs.querySelectorAll('.lab').forEach(l=>l.style.display='none');
 const PH=[['UserFiles/tc5.jpg','The workshop floor','big'],['UserFiles/comp1.jpg','STIHL shop','wide'],['images/tc12.jpg','A very large circular blade','wide'],
-['images/tc7.jpg','Running a CNC grinder','sm'],['images/tc11.jpg','Sharpening a large blade','sm'],['images/tc10.jpg','Circular blade on the grinder','sm'],
-['UserFiles/comp2.jpg','STIHL range','sm'],['UserFiles/tc2.jpg','Saw blade on the machine','sm'],['images/tc9.jpg','At the grinder','sm'],
-['images/tc8.jpg','CNC grinders','sm'],['UserFiles/tc1.jpg','CNC controls','sm'],['UserFiles/tc6.jpg','Grinding bay','sm']];
+['images/tc11.jpg','Sharpening a large blade','sm'],['images/tc7.jpg','Running a CNC grinder','sm'],['images/tc10.jpg','Circular blade on the grinder','sm']];
 const mos=$('shop');PH.forEach(([u,t,c])=>{const f=document.createElement('figure');f.className='mo '+c;f.tabIndex=0;f.innerHTML=`<img loading="lazy" src="https://www.acesaws.com.au/${u}" alt="${t}, Ace Saw Service"><i class="scan"></i><figcaption>${t}</figcaption>`;
  const open=()=>{$('lbi').src=f.querySelector('img').src;$('lbi').alt=t;$('lbp').textContent=t;$('lb').classList.add('on')};f.addEventListener('click',open);f.addEventListener('keydown',e=>{if(e.key==='Enter')open()});mos.appendChild(f)});
 const close=()=>$('lb').classList.remove('on');$('lbx').onclick=close;$('lb').addEventListener('click',e=>{if(e.target===$('lb'))close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
