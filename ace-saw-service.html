@@ -173,13 +173,58 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  .show{min-height:360px}
  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;gap:8px}.mbar a{flex:1;justify-content:center}
 }
+
+/* workshop photos */
+.mos{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:10px;margin-top:46px}
+.mo{position:relative;border-radius:14px;overflow:hidden;background:#0c0d0f;cursor:zoom-in;margin:0;isolation:isolate}
+.mo.big{grid-column:span 3;grid-row:span 2}.mo.wide{grid-column:span 3}.mo.sm{grid-column:span 2}
+.mo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) contrast(1.15) brightness(.85);transform:scale(1.04);transition:filter .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.mo::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(255,197,61,.42),rgba(215,50,42,.28));mix-blend-mode:multiply;transition:opacity .6s;pointer-events:none}
+.mo:hover img,.mo:focus-visible img,.mo.on img{filter:none;transform:scale(1.1)}
+.mo:hover::before,.mo:focus-visible::before,.mo.on::before{opacity:0}
+.mo figcaption{position:absolute;left:12px;bottom:10px;z-index:2;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.55);padding:4px 9px;border-radius:6px}
+.mo .scan{position:absolute;left:0;right:0;top:0;height:2px;z-index:2;background:var(--y);box-shadow:0 0 18px 4px rgba(255,197,61,.6);opacity:0;pointer-events:none}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(8,9,10,.93);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .3s;padding:5vh 5vw}
+.lb.on{opacity:1;pointer-events:auto}.lb img{max-width:100%;max-height:80vh;border-radius:10px;display:block;margin:auto;image-rendering:auto}
+.lb p{text-align:center;margin-top:12px;font-family:var(--mono);font-size:13px;color:var(--steel)}
+.lb button{position:absolute;top:16px;right:22px;background:none;border:0;font-size:38px;color:#fff;line-height:1}
+/* more we sharpen */
+.more{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.more span{font-family:var(--mono);font-size:12.5px;border:1px solid rgba(18,20,23,.16);border-radius:999px;padding:7px 13px;color:#2a2e33;background:#fff}
+.edge{margin-top:22px;font-size:19px;font-weight:600;color:#121417}
+/* steps */
+.st4{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:10px}
+.st4 div{border:1px solid var(--line);border-radius:18px;padding:26px;background:var(--bg)}
+.st4 i{font-style:normal;font-family:var(--mono);color:var(--y);font-size:13px}
+.st4 h3{font-size:21px;margin:10px 0 6px;letter-spacing:-.01em}.st4 p{color:var(--mute);font-size:15px}
+/* faq */
+.fq{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.fq details{border-bottom:1px solid var(--line);overflow:hidden}
+.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:18px;padding:20px 0;font-weight:600;font-size:18px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary i{flex:none;font-style:normal;color:var(--y);font-family:var(--mono);width:16px;text-align:center;transition:transform .3s}
+.fq details[open] summary i{transform:rotate(45deg)}
+.fq details p{padding:0 0 20px;color:#a6adb5;max-width:42em}
+.mapd{margin-top:22px;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);filter:grayscale(1) invert(.92) contrast(.9)}
+.mapd iframe{width:100%;height:100%;border:0;display:block}
+footer.big{border-top:1px solid var(--line);padding:60px 0 110px;color:var(--mute);font-size:14px}
+footer.big .fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:34px}
+footer.big h4{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--y);margin-bottom:14px;font-weight:500}
+footer.big .fg a{display:block;margin-bottom:8px}footer.big .fg a:hover{color:var(--fg)}
+footer.big .legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12.5px}
+.yrs .ev{position:absolute;top:0;transform:translateX(-50%);font-size:13px;color:#c9ced4;text-align:center;width:150px;line-height:1.35}
+.yrs .ev b{display:block;font-family:var(--mono);color:var(--y);font-size:12px;font-weight:500}
+@media (max-width:960px){.mos{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:130px}.mo.big{grid-column:span 2;grid-row:span 2}.mo.wide{grid-column:span 2}.mo.sm{grid-column:span 1}.mo:last-child{grid-column:span 2}
+ .mo img{filter:none}.mo::before{opacity:0}
+ .st4,.fq{grid-template-columns:minmax(0,1fr)}.fq{gap:30px}.fq summary{font-size:16.5px}.fq>div,.fq details{min-width:0}footer.big .fg{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .yrs .ev{width:100px;font-size:11.5px}}
 </style>
 </head>
 <body>
 <div class="concept">Concept preview made by EVRQANO for Ace Saw Service. Not the official website.</div>
 <nav><div class="wrap">
  <a href="#top" class="logo"><i>ACE</i><span>Ace Saw Service<small>BRAESIDE · EST. 1965</small></span></a>
- <div class="links"><a href="#sharpen">What we sharpen</a><a href="#machines">Machines</a><a href="#family">Since 1965</a><a href="#visit">Visit</a></div>
+ <div class="links"><a href="#sharpen">What we sharpen</a><a href="#shop">Machines</a><a href="#family">Since 1965</a><a href="#visit">Visit</a></div>
  <a class="btn btn-y" href="tel:0395807346">(03) 9580 7346</a>
 </div></nav>
 
@@ -188,7 +233,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="eyebrow">Saw &amp; tool sharpening · Braeside</div>
   <h1 style="margin-top:18px"><span class="ln"><span>Cut working</span></span><span class="ln"><span>time with</span></span><span class="ln"><span><em>sharp tools.</em></span></span></h1>
   <p class="lede">Saw blades sharpened, re-tipped and made. Knives, guillotine blades and cutters ground back to original spec. Family-run in Braeside since 1965, and a STIHL dealer for over 40 years.</p>
-  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-y" href="#sharpen">What can we sharpen?</a><a class="btn btn-o" href="#visit">Drop in</a></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-y" href="#sharpen">What can we sharpen?</a><a class="btn btn-o" href="#shop">See the workshop</a></div>
   <div class="ticks"><div><b data-n="1965">1965</b><span>Founded by Terry Titchener</span></div><div><b>1140<small style="font-size:18px">mm</small></b><span>Circular blades, up to</span></div><div><b>4300<small style="font-size:18px">mm+</small></b><span>Knives &amp; guillotines, up to</span></div></div>
  </div>
  <div>
@@ -203,6 +248,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div class="list" id="list"></div>
   <div class="show"><svg viewBox="0 0 400 260" id="ill"></svg><div><div class="scale" id="sc"></div><h3 id="sh"></h3><p id="sp"></p></div></div>
  </div>
+ <div class="more" data-rv><span>Bread slicer blades</span><span>Router bits</span><span>Drills to 3"</span><span>End mills</span><span>Hole saws</span><span>Mortise chains</span><span>Stump grinder inserts</span><span>Planer &amp; thicknesser blades</span><span>Mincer plates</span><span>2-man crosscut handsaws</span><span>3/4" harvester chains</span><span>Punch &amp; dies</span></div>
+ <p class="edge" data-rv>If it has a cutting edge, we can almost certainly sharpen it.</p>
 </div></section>
 
 <section id="machines"><div class="wrap">
@@ -214,6 +261,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <div><b>Deckel</b><span>Tool &amp; cutter grinders</span></div>
  </div>
  <p style="color:var(--mute);font-size:14px;margin-top:18px">Plus precision Japanese CNC surface grinders and British cylindrical grinders.</p>
+ <div class="mos" id="shop"></div>
+ <p style="color:var(--mute);font-size:13px;margin-top:14px;font-family:var(--mono)">Photos: Ace Saw Service's own workshop and STIHL shop. Hover or tap to see in colour.</p>
 </div></section>
 
 <section id="family" style="background:var(--bg2)"><div class="wrap fam">
@@ -231,6 +280,27 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
  </div>
 </div></section>
 
+<section id="how"><div class="wrap">
+ <div class="head"><div class="eyebrow">How it works</div><h2 style="margin-top:14px">Three steps <em>back to sharp.</em></h2></div>
+ <div class="st4">
+  <div data-rv><i>01</i><h3>Call or drop it in</h3><p>Ring (03) 9580 7346 or bring the blade, knife or cutter to 233 Governor Road, Braeside.</p></div>
+  <div data-rv><i>02</i><h3>Ground to original spec</h3><p>Sharpened or reground on German CNC and NC machines, Japanese surface grinders and British cylindrical grinders.</p></div>
+  <div data-rv><i>03</i><h3>Back to work</h3><p>Pick it up sharp. Blades and knives can also be made, re-tipped or made to a sample.</p></div>
+ </div>
+</div></section>
+
+<section id="faq" style="background:var(--bg2)"><div class="wrap fq">
+ <div><div class="eyebrow">Questions</div><h2 style="margin-top:14px">Before you <em>bring it in.</em></h2></div>
+ <div>
+  <details open><summary>What's the biggest blade you can do?<i>+</i></summary><p>Circular saw blades up to 1140mm diameter, circular knives to 1600mm and beyond, and knives and guillotine blades up to 4300mm+ long and 300mm wide. Bandsaws up to 100mm wide.</p></details>
+  <details><summary>Can you make a blade, not just sharpen it?<i>+</i></summary><p>Yes. Circular saw blades are manufactured, repaired and re-tipped (TCT and normal), and guillotine and thicknesser blades can be made to sample.</p></details>
+  <details><summary>Do you service chainsaws that aren't STIHL?<i>+</i></summary><p>Yes. Chainsaws and outdoor power equipment of all brands get full in-house servicing, repairs, rebuilds and chain sharpening.</p></details>
+  <details><summary>Do you do metal cutting blades?<i>+</i></summary><p>Yes: aluminium (non-ferrous) and metal (ferrous) cutting circular blades, HSS metal cutting blades up to 500mm diameter, and segmental HSS saws.</p></details>
+  <details><summary>Can I buy STIHL gear online?<i>+</i></summary><p>The STIHL sales platform is being rebuilt at the moment, so call or email for sales and servicing enquiries.</p></details>
+  <details><summary>Who runs Ace Saws?<i>+</i></summary><p>Terry Titchener started the business in 1965. He still owns it, and his family runs it day to day.</p></details>
+ </div>
+</div></section>
+
 <section id="visit"><div class="wrap visit">
  <div>
   <div class="head" style="margin-bottom:24px"><div class="eyebrow">Visit</div><h2 style="margin-top:14px">233 Governor Road, <em>Braeside.</em></h2></div>
@@ -239,11 +309,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
    <div class="row"><span>Phone</span><b><a href="tel:0395807346">(03) 9580 7346</a></b></div>
    <div class="row"><span>Email</span><b><a href="mailto:ace.saws@bigpond.net.au">ace.saws@bigpond.net.au</a></b></div>
   </div>
+  <div class="mapd"><iframe loading="lazy" title="Map" src="https://maps.google.com/maps?q=233%20Governor%20Rd%2C%20Braeside%20VIC%203195&z=15&output=embed"></iframe></div>
  </div>
  <div class="hrs" data-rv><div class="status" id="status"><i></i><span id="st">…</span></div><div id="hrs"></div></div>
 </div></section>
 
-<footer><div class="wrap"><span>© Ace Saw Service Pty Ltd · Braeside</span><span>Concept preview by EVRQANO</span></div></footer>
+<footer class="big"><div class="wrap"><div class="fg">
+ <div><div style="font-weight:700;font-size:20px;color:var(--fg)">Ace Saw Service</div><p style="margin-top:12px;max-width:26em">Saw, knife and tool sharpening and grinding, and a STIHL dealer. Family-run in Braeside since 1965.</p></div>
+ <div><h4>Sharpening</h4><a href="#sharpen">Circular saw blades</a><a href="#sharpen">Bandsaws</a><a href="#sharpen">Knives &amp; guillotines</a><a href="#sharpen">Tool &amp; cutter grinding</a></div>
+ <div><h4>STIHL</h4><a href="#family">Sales</a><a href="#family">Servicing &amp; repairs</a><a href="#faq">Chain sharpening</a></div>
+ <div><h4>Visit</h4><a href="#visit">233 Governor Rd, Braeside</a><a href="tel:0395807346">(03) 9580 7346</a><a href="mailto:ace.saws@bigpond.net.au">Email us</a></div>
+</div><div class="legal"><span>© Ace Saw Service Pty Ltd</span><span>Concept preview by EVRQANO</span></div></div></footer>
+<div class="lb" id="lb" role="dialog" aria-label="Photo"><button id="lbx" aria-label="Close">×</button><div><img id="lbi" alt=""><p id="lbp"></p></div></div>
 <div class="mbar"><a class="btn btn-y" href="tel:0395807346">Call us</a><a class="btn btn-o" style="background:var(--bg)" href="#visit">Directions</a></div>
 
 <script>
@@ -316,6 +393,15 @@ document.querySelectorAll('.it').forEach(b=>b.onclick=()=>pick(+b.dataset.i));pi
 
 /* years ruler */
 const yrs=$('yrs');[1965,1980,1995,2010,2026].forEach(y=>{const x=(y-1965)/(2026-1965)*100;yrs.insertAdjacentHTML('beforeend',`<div class="tk" style="left:${x}%"></div><div class="lab" style="left:${Math.min(Math.max(x,4),96)}%">${y}</div>`)});
+[[0,'1965','Terry Titchener founds Ace Saws','translateX(0);text-align:left'],[50,'40+ years','A STIHL dealer','translateX(-50%)'],[100,'2026','60 years, still family-run','translateX(-100%);text-align:right']].forEach(([x,b,t,tf])=>yrs.insertAdjacentHTML('beforeend',`<div class="ev" style="left:${x}%;transform:${tf}"><b>${b}</b>${t}</div>`));
+yrs.querySelectorAll('.lab').forEach(l=>l.style.display='none');
+const PH=[['UserFiles/tc5.jpg','The workshop floor','big'],['UserFiles/comp1.jpg','STIHL shop','wide'],['images/tc12.jpg','A very large circular blade','wide'],
+['images/tc7.jpg','Running a CNC grinder','sm'],['images/tc11.jpg','Sharpening a large blade','sm'],['images/tc10.jpg','Circular blade on the grinder','sm'],
+['UserFiles/comp2.jpg','STIHL range','sm'],['UserFiles/tc2.jpg','Saw blade on the machine','sm'],['images/tc9.jpg','At the grinder','sm'],
+['images/tc8.jpg','CNC grinders','sm'],['UserFiles/tc1.jpg','CNC controls','sm'],['UserFiles/tc6.jpg','Grinding bay','sm']];
+const mos=$('shop');PH.forEach(([u,t,c])=>{const f=document.createElement('figure');f.className='mo '+c;f.tabIndex=0;f.innerHTML=`<img loading="lazy" src="https://www.acesaws.com.au/${u}" alt="${t}, Ace Saw Service"><i class="scan"></i><figcaption>${t}</figcaption>`;
+ const open=()=>{$('lbi').src=f.querySelector('img').src;$('lbi').alt=t;$('lbp').textContent=t;$('lb').classList.add('on')};f.addEventListener('click',open);f.addEventListener('keydown',e=>{if(e.key==='Enter')open()});mos.appendChild(f)});
+const close=()=>$('lb').classList.remove('on');$('lbx').onclick=close;$('lb').addEventListener('click',e=>{if(e.target===$('lb'))close()});addEventListener('keydown',e=>{if(e.key==='Escape')close()});
 
 /* hours */
 const H=[['Monday',[8,17]],['Tuesday',[8,17]],['Wednesday',[8,17]],['Thursday',[8,17]],['Friday',[8,17]],['Saturday',[8,12]],['Sunday',null]];
@@ -333,6 +419,10 @@ gsap.from('.hero .eyebrow,.hero .lede,.ticks',{y:22,autoAlpha:0,duration:.9,stag
 gsap.from('.blade',{scale:.8,rotation:-90,autoAlpha:0,duration:1.2,ease:'power3.out',onComplete:sharpen});
 gsap.to('#yfill',{width:'100%',ease:'none',scrollTrigger:{trigger:'#yrs',start:'top 85%',end:'top 45%',scrub:.6}});
 gsap.from('.mach div',{y:30,autoAlpha:0,stagger:.08,duration:.7,scrollTrigger:{trigger:'.mach',start:'top 85%'}});
+gsap.utils.toArray('.mo').forEach((f,i)=>{gsap.from(f,{clipPath:'inset(50% 50% 50% 50% round 14px)',duration:1.1,delay:(i%6)*.06,ease:'power4.out',scrollTrigger:{trigger:f,start:'top 92%'}});
+ gsap.fromTo(f.querySelector('.scan'),{top:'0%',opacity:1},{top:'100%',opacity:0,duration:1.2,delay:.35+(i%6)*.06,ease:'power2.inOut',scrollTrigger:{trigger:f,start:'top 92%'}})});
+ScrollTrigger.matchMedia({'(max-width:960px)':()=>{gsap.utils.toArray('.mo').forEach(f=>ScrollTrigger.create({trigger:f,start:'top 60%',end:'bottom 40%',toggleClass:'on'}))}});
+gsap.from('.more span',{y:14,autoAlpha:0,stagger:.035,duration:.5,scrollTrigger:{trigger:'.more',start:'top 90%'}});
 gsap.utils.toArray('[data-rv],.it').forEach(el=>gsap.from(el,{y:24,autoAlpha:0,duration:.7,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 92%'}}));
 })();
 </script>
